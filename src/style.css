@@ -1621,11 +1621,13 @@ textarea.w-input {
 }
 
 .mega-heading {
+  margin: 0;
   text-transform: capitalize;
   padding-bottom: 0;
   font-family: Helvetica, Arial, sans-serif;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: var(--font-weight-card-heading);
+  line-height: 1.4;
 }
 
 .mega_menu-div {

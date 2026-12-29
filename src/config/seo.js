@@ -30,6 +30,24 @@ export const seoPages = {
     image: app.screenshot,
     imageAlt: `${app.name} app interface`,
   }])),
+  "/ai-solutions-services": {
+    "title": "AI Solutions & AI Search Optimization Services | Kas Webtech Solutions",
+    "description": "Explore AI solutions from Kas Webtech Solutions, including AI search optimization, AIO, AEO, GEO, chatbots, business automation, content and data analysis.",
+    "keywords": ["AI solutions services", "AI search optimization", "AIO", "answer engine optimization", "generative engine optimization", "AI chatbot development", "AI business automation"],
+    "canonical": "/ai-solutions-services"
+  },
+  "/email-marketing-services": {
+    "title": "Email Marketing Services That Help Your Business Grow | Kaswebtech Solutions",
+    "description": "Grow customer relationships with email marketing by Kaswebtech Solutions. Get campaign management, email design, newsletters, automation and performance tracking.",
+    "keywords": ["email marketing services", "email campaign management", "email automation", "newsletter marketing", "email template design", "email marketing strategy"],
+    "canonical": "/email-marketing-services"
+  },
+  "/whatsapp-marketing-services": {
+    "title": "WhatsApp Marketing Services for Business Growth | Kaswebtech Solutions",
+    "description": "Connect with customers through WhatsApp marketing, Business API integration, chatbots, automated replies and messaging campaigns by Kaswebtech Solutions.",
+    "keywords": ["WhatsApp marketing services", "WhatsApp Business API integration", "WhatsApp chatbot development", "WhatsApp automation", "WhatsApp campaigns"],
+    "canonical": "/whatsapp-marketing-services"
+  },
   "/paid-ads-google-meta": {
     "title": "Google Ads & Meta Ads Agency in Mohali and Chandigarh | Kas Webtech Solutions",
     "description": "Kas Webtech Solutions manages Google Ads, Facebook and Instagram campaigns in Mohali and Chandigarh, with targeting, creative design and conversion tracking.",

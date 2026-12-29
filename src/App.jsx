@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react'
 import { Navigate, Route, Routes } from 'react-router-dom'
 import HomePage from './pages/HomePage.jsx'
 import SiteLayout from './components/layout/SiteLayout.jsx'
+import PageLoader from './components/ui/PageLoader.jsx'
 const PortfolioPage = lazy(() => import('./pages/PortfolioPage.jsx'))
 const IndustrialTrainingsPage = lazy(() => import('./pages/IndustrialTrainingsPage.jsx'))
 const AppsPage = lazy(() => import('./pages/AppsPage.jsx'))
@@ -15,10 +16,13 @@ const SeoServicesPage = lazy(() => import('./pages/SeoServicesPage.jsx'))
 const SocialMediaPage = lazy(() => import('./pages/SocialMediaPage.jsx'))
 const AppDetailPage = lazy(() => import('./pages/AppDetailPage.jsx'))
 const PaidAdsPage = lazy(() => import('./pages/PaidAdsPage.jsx'))
+const WhatsAppMarketingPage = lazy(() => import('./pages/WhatsAppMarketingPage.jsx'))
+const EmailMarketingPage = lazy(() => import('./pages/EmailMarketingPage.jsx'))
+const AiSolutionsPage = lazy(() => import('./pages/AiSolutionsPage.jsx'))
 
 export default function App() {
   return (
-    <Suspense fallback={<div className="page-loading" role="status">Loading...</div>}>
+    <Suspense fallback={<PageLoader />}>
       <Routes>
         <Route element={<SiteLayout />}>
           <Route path="/" element={<HomePage />} />
@@ -36,6 +40,9 @@ export default function App() {
           <Route path="/social-media-services" element={<SocialMediaPage />} />
           <Route path="/social-media-services-2" element={<Navigate to="/social-media-services" replace />} />
           <Route path="/paid-ads-google-meta" element={<PaidAdsPage />} />
+          <Route path="/whatsapp-marketing-services" element={<WhatsAppMarketingPage />} />
+          <Route path="/email-marketing-services" element={<EmailMarketingPage />} />
+          <Route path="/ai-solutions-services" element={<AiSolutionsPage />} />
           <Route path="/:appSlug" element={<AppDetailPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>

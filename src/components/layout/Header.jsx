@@ -44,13 +44,12 @@ export default function Header() {
                       <div className="mega_menu-div">
                         <div className="submenu_div">
                           <div className="sub-heading-menu">
-                            <Link to="/digital-marketing" className="link-block-24 w-inline-block">
-                              <div className="mega-heading">
-                                {"digital marketing"}
-                              </div>
-                            </Link>
+                            <h3 className="mega-heading">Marketing Services</h3>
                           </div>
                           <div className="menu-mega">
+                            <Link to="/digital-marketing" className="nav-link submenu">
+                              {"Digital Marketing"}
+                            </Link>
                             <Link to="/seo-services" className="nav-link submenu">
                               {"SEO services"}
                             </Link>
@@ -60,26 +59,25 @@ export default function Header() {
                             <Link to="/paid-ads-google-meta" className="nav-link submenu">
                               {"Paid Ads (Google & Meta)"}
                             </Link>
-                            <a href="https://kaswebtechsolutions.com/whatsapp-marketing-services" className="nav-link submenu">
+                            <Link to="/whatsapp-marketing-services" className="nav-link submenu">
                               {"WhatsApp Marketing"}
-                            </a>
-                            <a href="https://kaswebtechsolutions.com/email-marketing-services" className="nav-link submenu">
+                            </Link>
+                            <Link to="/email-marketing-services" className="nav-link submenu">
                               {"Email Marketing"}
-                            </a>
-                            <a href="https://kaswebtechsolutions.com/ai-solutions-services" className="nav-link submenu">
+                            </Link>
+                            <Link to="/ai-solutions-services" className="nav-link submenu">
                               {"AI Solutions"}
-                            </a>
+                            </Link>
                           </div>
                         </div>
                         <div className="submenu_div">
                           <div className="sub-heading-menu">
-                            <a href="https://kaswebtechsolutions.com/website-development-services" className="link-block-24 w-inline-block">
-                              <div className="mega-heading">
-                                {"Website Development"}
-                              </div>
-                            </a>
+                            <h3 className="mega-heading">Development Services</h3>
                           </div>
                           <div className="menu-mega">
+                            <a href="https://kaswebtechsolutions.com/website-development-services" className="nav-link submenu">
+                              {"Website Development"}
+                            </a>
                             <a href="https://kaswebtechsolutions.com/frontend-development-services" className="nav-link submenu">
                               {"Frontend Development"}
                             </a>
@@ -102,13 +100,12 @@ export default function Header() {
                         </div>
                         <div className="submenu_div">
                           <div className="sub-heading-menu">
-                            <a href="https://kaswebtechsolutions.com/website-designing-services" className="link-block-24 w-inline-block">
-                              <div className="mega-heading">
-                                {"Website Designing"}
-                              </div>
-                            </a>
+                            <h3 className="mega-heading">Design Services</h3>
                           </div>
                           <div className="menu-mega">
+                            <a href="https://kaswebtechsolutions.com/website-designing-services" className="nav-link submenu">
+                              {"Website Designing"}
+                            </a>
                             <a href="https://kaswebtechsolutions.com/figma-designing-services" className="nav-link submenu">
                               {"Figma Designing"}
                             </a>

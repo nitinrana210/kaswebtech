@@ -1,0 +1,1237 @@
+.reference-page--whatsapp-marketing-services .w-button {
+  color: var(--color-white);
+  line-height: inherit;
+  cursor: pointer;
+  background-color: var(--color-control-blue);
+  border: 0;
+  border-radius: 0;
+  padding: 9px 15px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.reference-page--whatsapp-marketing-services input.w-button {
+  -webkit-appearance: button;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page {
+  color: var(--color-social-page-text);
+  padding-top: 130px;
+  padding-bottom: 1px;
+  font-family: Helvetica;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-hero {
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+  background-color: var(--color-leadership-panel-surface);
+  border-radius: 28px;
+  grid-template-rows: auto;
+  grid-template-columns: 62% 38%;
+  align-items: center;
+  width: 91%;
+  max-width: 1240px;
+  margin: 0 auto 88px;
+  padding: 4%;
+  display: grid;
+  overflow: hidden;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-eyebrow {
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-headline {
+  letter-spacing: -.05em;
+  margin: 0 0 14px;
+  font-size: clamp(36px, 3.45vw, 50px);
+  font-weight: var(--font-weight-card-heading);
+  line-height: 1.06;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-accent {
+  color: var(--color-social-accent-text);
+  font-style: normal;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-copy {
+  color: var(--color-text-portfolio);
+  margin: 0 0 14px;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-actions {
+  grid-column-gap: 10px;
+  grid-row-gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 26px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-consult {
+  color: var(--color-social-page-text);
+  background-color: var(--color-footer-ai-link-hover-border);
+  border-radius: 60px;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 22px;
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-contact {
+  color: var(--color-social-page-text);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-social-contact-border);
+  border-radius: 60px;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 22px;
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-services {
+  background-color: var(--color-surface-lavender);
+  border-radius: 28px;
+  width: 91%;
+  max-width: 1240px;
+  margin: 0 auto 88px;
+  padding: 4%;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-intro {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 36px;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-heading {
+  letter-spacing: -.05em;
+  margin: 0 0 14px;
+  font-size: clamp(32px, 3vw, 44px);
+  font-weight: var(--font-weight-card-heading);
+  line-height: 1.06;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-heading.nr-hed-center {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-track {
+  grid-column-gap: 16px;
+  scrollbar-width: none;
+  flex-flow: row;
+  grid-template-rows: auto;
+  grid-template-columns: none;
+  grid-auto-columns: calc(31.25% - 15px);
+  grid-auto-flow: column;
+  align-items: stretch;
+  display: flex;
+  overflow: auto hidden;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-card {
+  background-color: var(--color-white);
+  border-radius: 20px;
+  flex: 0 0 calc(31.25% - 15px);
+  min-width: 0;
+  padding: 26px;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-services-mint {
+  color: var(--color-social-services-mint-text);
+  background-color: var(--color-social-services-mint-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-glyph {
+  width: 25px;
+  height: 25px;
+  display: block;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-title {
+  letter-spacing: -.03em;
+  margin: 0 0 14px;
+  font-size: 22px;
+  font-weight: var(--font-weight-card-heading);
+  line-height: 1.18;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-services-rose {
+  color: var(--color-social-services-rose-text);
+  background-color: var(--color-social-services-rose-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-services-sky {
+  color: var(--color-social-services-sky-text);
+  background-color: var(--color-benefit-communication-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-services-peach {
+  color: var(--color-social-services-peach-text);
+  background-color: var(--color-social-services-peach-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-services-blue {
+  color: var(--color-social-services-blue-text);
+  background-color: var(--color-learn-sky-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-services-lavender {
+  color: var(--color-social-services-lavender-text);
+  background-color: var(--color-surface-lavender);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-services-lemon {
+  color: var(--color-social-services-lemon-text);
+  background-color: var(--color-social-services-lemon-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-controls {
+  grid-column-gap: 8px;
+  grid-row-gap: 8px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 26px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-arrow {
+  color: var(--color-social-page-text);
+  cursor: pointer;
+  background-color: var(--color-white);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-reasons {
+  grid-column-gap: 6%;
+  grid-row-gap: 6%;
+  grid-template-rows: auto;
+  grid-template-columns: 44% 50%;
+  align-items: center;
+  width: 91%;
+  max-width: 1240px;
+  margin: 0 auto 88px;
+  display: grid;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-lead {
+  text-align: left;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-reasons-grid {
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+  grid-template-rows: auto;
+  grid-template-columns: 1fr;
+  display: grid;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-benefit {
+  border-bottom: 1px solid var(--color-social-benefit-border);
+  padding: 16px 0 16px 50px;
+  position: relative;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-process {
+  background-color: var(--color-social-process-surface);
+  border-radius: 28px;
+  width: 91%;
+  max-width: 1240px;
+  margin: 0 auto 88px;
+  padding: 4%;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-process-grid {
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+  grid-template-rows: auto;
+  grid-template-columns: 1fr 1fr 1fr;
+  display: grid;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-step {
+  padding: 24px;
+  position: relative;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-process-mint {
+  color: var(--color-social-process-mint-text);
+  background-color: var(--color-social-process-mint-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-process-rose {
+  color: var(--color-social-process-rose-text);
+  background-color: var(--color-surface-lavender);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-process-sky {
+  color: var(--color-social-process-sky-text);
+  background-color: var(--color-social-process-sky-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-process-peach {
+  color: var(--color-social-process-peach-text);
+  background-color: var(--color-aboutpage-surface-6);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-process-blue {
+  color: var(--color-social-process-blue-text);
+  background-color: var(--color-social-process-blue-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-process-lavender {
+  color: var(--color-social-process-lavender-text);
+  background-color: var(--color-social-process-lavender-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industries {
+  grid-column-gap: 5%;
+  grid-row-gap: 5%;
+  background-color: var(--color-social-industries-surface);
+  border-radius: 28px;
+  grid-template-rows: auto;
+  grid-template-columns: 36% 59%;
+  align-items: center;
+  width: 91%;
+  max-width: 1240px;
+  margin: 0 auto 88px;
+  padding: 4%;
+  display: grid;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industries-grid {
+  grid-column-gap: 16px;
+  grid-row-gap: 16px;
+  grid-template-rows: auto;
+  grid-template-columns: 1fr 1fr;
+  display: grid;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industry {
+  grid-column-gap: 12px;
+  grid-row-gap: 12px;
+  background-color: var(--color-white);
+  border-radius: 15px;
+  align-items: center;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industries-mint {
+  color: var(--color-social-process-mint-text);
+  background-color: var(--color-social-process-mint-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industries-rose {
+  color: var(--color-social-process-rose-text);
+  background-color: var(--color-surface-lavender);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industries-sky {
+  color: var(--color-social-process-sky-text);
+  background-color: var(--color-social-process-sky-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industries-peach {
+  color: var(--color-social-process-peach-text);
+  background-color: var(--color-aboutpage-surface-6);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industries-blue {
+  color: var(--color-social-process-blue-text);
+  background-color: var(--color-social-process-blue-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industries-lavender {
+  color: var(--color-social-process-lavender-text);
+  background-color: var(--color-social-process-lavender-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industries-lemon {
+  color: var(--color-social-process-mint-text);
+  background-color: var(--color-social-process-mint-surface);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-industries-mint-local {
+  color: var(--color-social-process-rose-text);
+  background-color: var(--color-surface-lavender);
+  border-radius: 15px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0;
+  display: flex;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-location {
+  grid-column-gap: 6%;
+  grid-row-gap: 6%;
+  grid-template-rows: auto;
+  grid-template-columns: 40% 54%;
+  width: 91%;
+  max-width: 1240px;
+  margin: 0 auto 88px;
+  display: grid;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-consultation {
+  color: var(--color-white);
+  text-align: center;
+  background-color: var(--color-social-consultation-surface);
+  border-radius: 28px;
+  width: 91%;
+  max-width: 1240px;
+  margin: 0 auto 88px;
+  padding: 4%;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-light {
+  color: var(--color-social-light-text);
+  max-width: 690px;
+  margin: 18px auto;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-benefit-title {
+  letter-spacing: -.03em;
+  margin-top: 0;
+  margin-bottom: 4px;
+  font-size: 20px;
+  font-weight: var(--font-weight-card-heading);
+  line-height: 1.18;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-benefit-copy {
+  color: var(--color-text-portfolio);
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+@media screen and (max-width: 991px) {
+
+  .reference-page--whatsapp-marketing-services .nr-social-hero {
+    grid-column-gap: 24px;
+    grid-row-gap: 24px;
+    grid-template-rows: auto;
+    grid-template-columns: 1fr;
+    margin-bottom: 58px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-headline {
+    font-size: 36px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-services {
+    margin-bottom: 58px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-heading {
+    font-size: 32px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-track {
+    grid-auto-columns: calc(50% - 8px);
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-card {
+    flex-basis: calc(50% - 8px);
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-reasons {
+    grid-column-gap: 24px;
+    grid-row-gap: 24px;
+    grid-template-rows: auto;
+    grid-template-columns: 1fr;
+    margin-bottom: 58px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-process {
+    margin-bottom: 58px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-process-grid {
+    grid-template-rows: auto;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-step {
+    padding: 15px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-industries,
+  .reference-page--whatsapp-marketing-services .nr-social-location {
+    grid-column-gap: 24px;
+    grid-row-gap: 24px;
+    grid-template-rows: auto;
+    grid-template-columns: 1fr;
+    margin-bottom: 58px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-consultation {
+    margin-bottom: 58px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+
+  .reference-page--whatsapp-marketing-services .nr-social-hero {
+    margin-bottom: 46px;
+    padding: 28px 18px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-headline {
+    font-size: 32px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-services {
+    margin-bottom: 46px;
+    padding: 28px 18px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-heading {
+    font-size: 28px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-track {
+    grid-auto-columns: 93%;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-card {
+    flex-basis: 93%;
+    padding: 20px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-title {
+    font-size: 20px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-reasons {
+    margin-bottom: 46px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-reasons-grid {
+    grid-template-rows: auto;
+    grid-template-columns: 1fr;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-process {
+    margin-bottom: 46px;
+    padding: 28px 18px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-process-grid {
+    grid-template-rows: auto;
+    grid-template-columns: 1fr;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-step {
+    padding: 16px 0;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-industries {
+    margin-bottom: 46px;
+    padding: 28px 18px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-industries-grid {
+    grid-template-rows: auto;
+    grid-template-columns: 1fr;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-location {
+    margin-bottom: 46px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-consultation {
+    margin-bottom: 46px;
+    padding: 28px 18px;
+  }
+}
+
+@media screen and (max-width: 479px) {
+
+  .reference-page--whatsapp-marketing-services .nr-social-headline {
+    font-size: 30px;
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-heading {
+    font-size: 26px;
+  }
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page,
+.reference-page--whatsapp-marketing-services .nr-social-page :is(h1, h2, h3, p, a, summary) {
+  font-family: Helvetica, Arial, sans-serif
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page :is(h1, h2, h3) {
+  color: inherit
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-hero {
+  background: radial-gradient(circle at 85% 95%, var(--color-social-hero-surface), var(--color-apps-hero-surface-3) 43%), var(--color-leadership-panel-surface)
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-consultation {
+  background: radial-gradient(ellipse at bottom right, var(--color-social-consultation-surface-2), var(--color-apps-hero-surface-3) 49%), var(--color-social-consultation-surface)
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page :is(.nr-social-contact, .nr-social-consult):after {
+  content: '';
+  margin-left: 12px;
+  width: 14px;
+  height: 14px;
+  background: linear-gradient(currentColor, currentColor) right top/12px 2px no-repeat, linear-gradient(currentColor, currentColor) right top/2px 12px no-repeat, linear-gradient(135deg, var(--color-apps-hero-surface-3) 44%, currentColor 45% 54%, var(--color-apps-hero-surface-3) 55%)
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page :is(.nr-social-contact, .nr-social-consult):hover {
+  background: var(--color-social-page-text);
+  color: var(--color-white)
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-consultation .nr-social-consult:hover {
+  background: var(--color-white);
+  color: var(--color-social-page-text)
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-eyebrow:before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--color-footer-ai-link-hover-border);
+  border-radius: 50%;
+  margin-right: 9px
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-benefit:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 18px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: center/19px no-repeat url("/images/whatsapp-marketing/decoration-2463e6b7b2.svg") var(--color-social-benefit-surface)
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-benefit .nr-social-title {
+  font-size: 20px;
+  margin-bottom: 4px
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-benefit p {
+  margin-bottom: 0
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-track::-webkit-scrollbar {
+  display: none
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-track {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  overscroll-behavior-x: contain
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-card {
+  scroll-snap-align: start
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-track.nr-social-drag {
+  scroll-snap-type: none;
+  cursor: grabbing
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-arrow:is(:focus-visible, :hover) {
+  color: var(--color-white);
+  background: var(--color-footer-ai-link-hover-border)
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 6px;
+  background: var(--color-social-dot-surface);
+  transition: width .2s
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-active {
+  width: 24px;
+  background: var(--color-footer-ai-link-hover-border)
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-step .nr-social-glyph {
+  width: 30px;
+  height: 30px
+}
+
+@media(min-width:992px) {
+  .reference-page--whatsapp-marketing-services .nr-social-step:not(:nth-child(3n)):after {
+    position: absolute;
+    content: '';
+    left: 108px;
+    right: 0;
+    top: 53px;
+    border-top: 2px dashed var(--color-social-step-border)
+  }
+}
+
+@media(max-width:767px) {
+  .reference-page--whatsapp-marketing-services .nr-social-step {
+    padding-left: 68px
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-step>span {
+    position: absolute;
+    left: 0;
+    top: 18px;
+    width: 46px;
+    height: 46px
+  }
+}
+
+.reference-page--whatsapp-marketing-services .kx-chat {
+  background: var(--color-white);
+  max-width: 385px;
+  margin: auto;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 25px 56px var(--color-kx-chat-shadow)
+}
+
+.reference-page--whatsapp-marketing-services .kx-chatname {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: var(--color-kx-chatname-surface);
+  color: var(--color-white);
+  padding: 18px 24px;
+  font-size: 17px;
+  font-weight: 600
+}
+
+.reference-page--whatsapp-marketing-services .kx-chatname small,
+.reference-page--whatsapp-marketing-services .kx-options small {
+  display: block;
+  font-size: 13px;
+  font-weight: 400
+}
+
+.reference-page--whatsapp-marketing-services .kx-chatname span {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: var(--color-kx-chatname-surface-2)
+}
+
+.reference-page--whatsapp-marketing-services .kx-chatname svg {
+  width: 100%
+}
+
+.reference-page--whatsapp-marketing-services .kx-feed {
+  padding: 22px 18px;
+  background: var(--color-kx-feed-surface);
+  font-size: 15px;
+  line-height: 1.45;
+  min-height: 264px
+}
+
+.reference-page--whatsapp-marketing-services .kx-feed div {
+  padding: 11px 14px;
+  background: var(--color-white);
+  max-width: 88%;
+  width: fit-content;
+  border-radius: 0 14px 14px;
+  box-shadow: 0 1px 3px var(--color-kx-feed-shadow)
+}
+
+.reference-page--whatsapp-marketing-services #ask {
+  background: var(--color-whatsapp-marketing-services-surface);
+  margin: 15px 0 15px auto;
+  border-radius: 14px 0 14px 14px
+}
+
+.reference-page--whatsapp-marketing-services .kx-options {
+  text-align: center;
+  padding: 15px 4px 20px
+}
+
+.reference-page--whatsapp-marketing-services .kx-options button {
+  border-radius: 30px;
+  margin: 8px 2px 0;
+  padding: 9px 12px;
+  border: 1px solid var(--color-kx-options-border);
+  background: var(--color-white);
+  color: var(--color-kx-options-text);
+  font-size: 14px;
+  font-weight: 400
+}
+
+.reference-page--whatsapp-marketing-services .kx-options button[aria-pressed=true] {
+  color: var(--color-white);
+  background: var(--color-kx-options-text);
+  border-color: var(--color-kx-options-text)
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page .nr-social-hero {
+  background: linear-gradient(110deg, var(--color-digital-scope-surface), var(--color-social-hero-surface-2));
+  align-items: center;
+  grid-template-columns: 1.17fr 1fr
+}
+
+.reference-page--whatsapp-marketing-services .nr-wa-design {
+  width: 100%;
+  max-width: 530px;
+  min-width: 0;
+  justify-self: center
+}
+
+.reference-page--whatsapp-marketing-services .nr-wa-art {
+  width: 100%;
+  display: block;
+  height: auto
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page .nr-social-eyebrow {
+  line-height: 1.5
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page .nr-social-headline {
+  font-size: clamp(38px, 3.6vw, 54px);
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page .nr-social-heading {
+  text-wrap: balance;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page .nr-social-card {
+  height: auto;
+  min-height: 312px
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page .nr-social-reasons,
+.reference-page--whatsapp-marketing-services .nr-social-page .nr-social-location {
+  align-items: center
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page .nr-social-light {
+  max-width: 830px
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-page .nr-social-actions {
+  flex-wrap: wrap
+}
+
+.reference-page--whatsapp-marketing-services #services {
+  scroll-margin-top: 112px
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-intro .nr-social-copy+.nr-social-copy {
+  margin-top: 3px
+}
+
+.reference-page--whatsapp-marketing-services .wa-list {
+  background: var(--color-wa-list-surface);
+  border-radius: 24px;
+  padding: clamp(22px, 3vw, 42px);
+  color: var(--color-wa-list-text);
+  font-size: 16px;
+  line-height: 1.5
+}
+
+.reference-page--whatsapp-marketing-services .wa-list ul {
+  padding: 0;
+  margin: 16px 0 0;
+  list-style: none
+}
+
+.reference-page--whatsapp-marketing-services .wa-list li {
+  display: flex;
+  gap: 12px;
+  align-items: start;
+  padding: 10px 0;
+  border-top: 1px solid var(--color-wa-list-border)
+}
+
+.reference-page--whatsapp-marketing-services .wa-list li:before {
+  content: '✓';
+  background: var(--color-accent);
+  color: var(--color-white);
+  border-radius: 50%;
+  width: 20px;
+  line-height: 20px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 13px;
+  flex: none;
+  margin-top: 2px
+}
+
+.reference-page--whatsapp-marketing-services .kx-chat {
+  border: 1px solid var(--color-kx-chat-border);
+  box-shadow: 0 8px 28px var(--color-kx-chat-shadow-2);
+  max-width: none;
+  margin: 22px 0 0;
+  text-align: left;
+  color: var(--color-kx-chat-text)
+}
+
+.reference-page--whatsapp-marketing-services .kx-chatname {
+  padding: 10px 20px;
+  font: 600 16px Helvetica, Arial;
+  background: var(--color-kx-chatname-surface-3)
+}
+
+.reference-page--whatsapp-marketing-services .kx-chatname small {
+  font-size: 12px;
+  color: var(--color-kx-chatname-text);
+  margin-top: 3px
+}
+
+.reference-page--whatsapp-marketing-services .kx-chatname span {
+  background: var(--color-kx-chatname-surface-4);
+  width: 35px;
+  height: 35px
+}
+
+.reference-page--whatsapp-marketing-services .kx-feed {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 20px;
+  background: var(--color-kx-feed-surface-2);
+  font: 14px/1.4 Helvetica, Arial
+}
+
+.reference-page--whatsapp-marketing-services .kx-feed div {
+  padding: 10px 14px
+}
+
+.reference-page--whatsapp-marketing-services .kx-feed>div:first-child {
+  display: none
+}
+
+.reference-page--whatsapp-marketing-services #ask {
+  margin: 0 0 0 auto;
+  background: var(--color-whatsapp-marketing-services-surface-2)
+}
+
+.reference-page--whatsapp-marketing-services #reply {
+  min-height: 60px
+}
+
+.reference-page--whatsapp-marketing-services .kx-options {
+  padding: 11px 6px 14px
+}
+
+.reference-page--whatsapp-marketing-services .kx-options small {
+  font: 13px Helvetica, Arial
+}
+
+.reference-page--whatsapp-marketing-services .kx-options button {
+  font: 600 13px Helvetica, Arial;
+  color: var(--color-kx-chatname-surface-3);
+  border-color: var(--color-dropdown-surface);
+  padding: 8px 14px
+}
+
+.reference-page--whatsapp-marketing-services .kx-options button[aria-pressed=true],
+.reference-page--whatsapp-marketing-services .kx-options button:hover {
+  background: var(--color-accent);
+  color: var(--color-white);
+  border-color: var(--color-accent)
+}
+
+@media(max-width:991px) {
+  .reference-page--whatsapp-marketing-services .nr-social-page .nr-social-hero {
+    grid-template-columns: 1fr
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-wa-design {
+    max-width: 420px;
+    margin: auto
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-page .nr-social-headline {
+    font-size: 40px
+  }
+}
+
+@media(max-width:767px) {
+  .reference-page--whatsapp-marketing-services .nr-social-page .nr-social-headline {
+    font-size: clamp(30px, 8.2vw, 39px);
+    text-wrap: initial
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-wa-design {
+    max-width: 350px
+  }
+
+  .reference-page--whatsapp-marketing-services .nr-social-page .nr-social-card {
+    min-height: 0
+  }
+
+  .reference-page--whatsapp-marketing-services .kx-options button {
+    font-size: 12px;
+    padding: 9px 10px
+  }
+
+  .reference-page--whatsapp-marketing-services .kx-feed {
+    padding: 14px
+  }
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-track.reference-carousel {
+  display: block;
+  overflow: hidden;
+  scroll-snap-type: none;
+  gap: 0;
+  touch-action: pan-y;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-track>.swiper-wrapper {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-track .swiper-slide {
+  width: calc(31.25% - 15px);
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-track .nr-social-card {
+  width: 100%;
+  height: 100%;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-arrow {
+  border: 0;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-pagination {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.reference-page--whatsapp-marketing-services .nr-social-dot {
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+@media(max-width:991px) {
+  .reference-page--whatsapp-marketing-services .nr-social-track .swiper-slide {
+    width: calc(50% - 8px);
+  }
+}
+
+@media(max-width:767px) {
+  .reference-page--whatsapp-marketing-services .nr-social-track .swiper-slide {
+    width: 93%;
+  }
+}
+
+.reference-page--whatsapp-marketing-services .kx-options button {
+  font-weight: 400;
+  cursor: pointer;
+}

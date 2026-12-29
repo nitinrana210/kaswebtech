@@ -1,0 +1,101 @@
+html.kas-is-loading { overflow: hidden; }
+
+.kas-loader {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  padding: 110px 28px;
+  overflow: hidden;
+  color: var(--color-white);
+  background: var(--color-ink-deep);
+  font-family: Helvetica, Arial, sans-serif;
+  text-align: center;
+}
+
+.kas-loader::before, .kas-loader::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.kas-loader::before {
+  background: linear-gradient(var(--color-white-a10) 1px, var(--color-transparent) 1px), linear-gradient(90deg, var(--color-white-a10) 1px, var(--color-transparent) 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse at center, var(--color-black), var(--color-transparent) 68%);
+  opacity: .24;
+}
+.kas-loader::after { background: radial-gradient(ellipse at 50% 44%, var(--color-brand-a10), var(--color-transparent) 52%); }
+.kas-boot-loader { position: fixed; inset: 0; z-index: 10000; transform: translateY(0); transition: transform 600ms cubic-bezier(.76, 0, .24, 1), visibility 600ms; }
+.kas-loader--leaving { transform: translateY(-100%); visibility: hidden; pointer-events: none; }
+.kas-route-loader { min-height: 100vh; min-height: 100svh; }
+.kas-loader__brand { position: absolute; top: 32px; left: 40px; width: 148px; height: auto; }
+.kas-loader__status { position: absolute; top: 54px; right: 40px; display: flex; align-items: center; gap: 9px; color: var(--color-white-a60); font-size: 10px; line-height: 1.4; letter-spacing: 2px; text-transform: uppercase; }
+.kas-loader__status i { width: 5px; height: 5px; border-radius: 50%; background: var(--color-brand); box-shadow: 0 0 12px var(--color-brand-a50); animation: kas-loader-blink 1.8s ease-in-out infinite; }
+.kas-loader__content { position: relative; width: fit-content; max-width: 100%; }
+
+.kas-loader__mark { position: relative; padding: 28px 36px 30px; }
+.kas-loader__corner { position: absolute; width: 16px; height: 16px; border-color: var(--color-brand-a60); border-style: solid; border-width: 0; }
+.kas-loader__corner:nth-child(1) { top: 0; left: 0; border-top-width: 1px; border-left-width: 1px; }
+.kas-loader__corner:nth-child(2) { top: 0; right: 0; border-top-width: 1px; border-right-width: 1px; }
+.kas-loader__corner:nth-child(3) { bottom: 0; left: 0; border-bottom-width: 1px; border-left-width: 1px; }
+.kas-loader__corner:nth-child(4) { bottom: 0; right: 0; border-bottom-width: 1px; border-right-width: 1px; }
+.kas-loader__word {
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+  padding-right: .08em;
+  color: var(--color-transparent);
+  -webkit-text-stroke: 1px var(--color-white-a30);
+  font-size: clamp(112px, 14vw, 184px);
+  font-weight: 600;
+  line-height: .94;
+  letter-spacing: -.08em;
+}
+.kas-loader__fill {
+  position: absolute;
+  inset: 0;
+  padding-right: .08em;
+  color: var(--color-brand);
+  -webkit-text-stroke: 1px var(--color-brand);
+  text-shadow: 0 0 60px var(--color-brand-a20);
+  clip-path: inset(0 100% 0 0);
+  animation: kas-loader-reveal 2.2s cubic-bezier(.65, 0, .35, 1) infinite;
+}
+.kas-loader__signature { display: block; margin-top: 16px; color: var(--color-white-a80); font-size: 11px; font-weight: 400; line-height: 1.4; letter-spacing: 6px; text-transform: uppercase; }
+.kas-loader__progress { width: 160px; height: 2px; margin: 42px auto 22px; overflow: hidden; background: var(--color-white-a10); }
+.kas-loader__progress span { display: block; width: 45%; height: 100%; background: linear-gradient(90deg, var(--color-brand), var(--color-brand-light)); animation: kas-loader-scan 1.5s ease-in-out infinite; }
+.kas-loader .kas-loader__caption { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0; color: var(--color-white-a60); font-size: 12px; font-weight: 400; line-height: 1.5; letter-spacing: .3px; }
+.kas-loader__equalizer { display: inline-flex; align-items: center; gap: 3px; height: 13px; }
+.kas-loader__equalizer i { width: 2px; height: 10px; background: var(--color-brand); animation: kas-loader-level 1s ease-in-out infinite alternate; }
+.kas-loader__equalizer i:nth-child(2) { animation-delay: -.35s; }
+.kas-loader__equalizer i:nth-child(3) { animation-delay: -.7s; }
+.kas-loader__footer { position: absolute; right: 40px; bottom: 30px; left: 40px; display: flex; justify-content: space-between; gap: 20px; padding-top: 20px; border-top: 1px solid var(--color-white-a10); color: var(--color-white-a40); font-size: 10px; line-height: 1.4; letter-spacing: 1.5px; }
+.kas-loader__ellipsis { display: inline-block; width: 14px; text-align: left; }
+
+@keyframes kas-loader-reveal { 0%, 8% { clip-path: inset(0 100% 0 0); } 48%, 68% { clip-path: inset(0 0 0 0); } 95%, 100% { clip-path: inset(0 0 0 100%); } }
+@keyframes kas-loader-scan { from { transform: translateX(-110%); } to { transform: translateX(330%); } }
+@keyframes kas-loader-level { from { transform: scaleY(.35); opacity: .5; } to { transform: scaleY(1); opacity: 1; } }
+@keyframes kas-loader-blink { 50% { opacity: .35; } }
+
+@media (max-width: 600px) {
+  .kas-loader { padding: 100px 24px; }
+  .kas-loader__brand { top: 26px; left: 24px; width: 120px; }
+  .kas-loader__status { top: 45px; right: 24px; font-size: 8px; letter-spacing: 1px; gap: 6px; }
+  .kas-loader__mark { padding: 24px 22px 26px; }
+  .kas-loader__word { font-size: clamp(104px, 26vw, 140px); }
+  .kas-loader__signature { margin-top: 14px; font-size: 9px; letter-spacing: 4px; }
+  .kas-loader__progress { margin-top: 34px; }
+  .kas-loader__footer { right: 24px; bottom: 24px; left: 24px; gap: 12px; font-size: 8px; letter-spacing: .6px; }
+}
+@media (max-height: 500px) {
+  .kas-loader { padding-top: 72px; padding-bottom: 64px; }
+  .kas-loader__brand { top: 16px; width: 88px; }
+  .kas-loader__status { top: 30px; }
+  .kas-loader__word { font-size: 80px; }
+  .kas-loader__mark { padding: 12px 26px; }
+  .kas-loader__signature { margin-top: 10px; font-size: 8px; }
+  .kas-loader__progress { margin-top: 18px; margin-bottom: 12px; }
+  .kas-loader__caption { font-size: 11px; }
+  .kas-loader__footer { bottom: 16px; padding-top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kas-loader, .kas-loader * { animation: none !important; transition: none !important; }
+  .kas-loader__fill { clip-path: none; }
+}

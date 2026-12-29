@@ -3,8 +3,10 @@ import { Outlet, useLocation } from 'react-router-dom'
 import Header from './Header.jsx'
 import SeoMetadata from './SeoMetadata.jsx'
 import Footer from './Footer.jsx'
+import useInitialLoader from '../../hooks/useInitialLoader.js'
 
 export default function SiteLayout() {
+  useInitialLoader()
   const { pathname, hash } = useLocation()
   const portfolio = pathname === '/portfolio'
   const innerPage = !portfolio && pathname !== '/'

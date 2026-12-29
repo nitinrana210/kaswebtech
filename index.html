@@ -1,10 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="kas-is-loading">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/images/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#150d17" />
+    <link rel="stylesheet" href="/src/styles/variables.css" />
+    <link rel="stylesheet" href="/src/styles/loader.css" />
     <!-- seo:start -->
     <title>Kaswebtech | Global Digital Agency, Web Design &amp; IT Services</title>
     <meta name="description" content="Kaswebtech is a global digital agency delivering professional web design, IT services, and smart digital solutions to help businesses build, grow, and succeed online." />
@@ -27,7 +29,23 @@
     <!-- seo:end -->
   </head>
   <body id="kas-home">
-    <div id="root"></div>
+    <div id="kas-boot-loader" class="kas-loader kas-boot-loader" role="status" aria-live="polite" aria-atomic="true">
+      <img class="kas-loader__brand" src="/images/kaswebtech-logo.png" alt="Kaswebtech Solutions" width="148" height="62" fetchpriority="high" />
+      <span class="kas-loader__status" aria-hidden="true"><i></i>Getting ready</span>
+      <div class="kas-loader__content">
+        <div class="kas-loader__mark" aria-hidden="true">
+          <span class="kas-loader__corner"></span><span class="kas-loader__corner"></span>
+          <span class="kas-loader__corner"></span><span class="kas-loader__corner"></span>
+          <div class="kas-loader__word">KAS<span class="kas-loader__fill">KAS</span></div>
+          <span class="kas-loader__signature">Webtech Solutions</span>
+        </div>
+        <div class="kas-loader__progress" aria-hidden="true"><span></span></div>
+        <p class="kas-loader__caption"><span class="kas-loader__equalizer" aria-hidden="true"><i></i><i></i><i></i></span>Loading your experience</p>
+      </div>
+      <div class="kas-loader__footer" aria-hidden="true"><span>Design. Develop. Grow.</span><span>Just a moment<span class="kas-loader__ellipsis">...</span></span></div>
+    </div>
+    <div id="root" inert aria-busy="true"></div>
+    <noscript><style>.kas-boot-loader{display:none}html.kas-is-loading{overflow:auto}</style><p>Please enable JavaScript to view Kaswebtech Solutions.</p></noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

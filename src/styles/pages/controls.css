@@ -46,7 +46,6 @@
 .reference-page--industrial-trainings textarea.input.w-input { height: 120px; }
 .reference-page--contact-us textarea.k3-message.w-input { height: auto; }
 .reference-page--contact-us select.w-select { display: block; }
-.page-loading { min-height: 100vh; display: grid; place-items: center; font-family: Helvetica, Arial, sans-serif; color: var(--color-ink); }
 
 .reference-page :is(.nr-blog-empty, .nr-apps-empty):not([hidden]) { display: block; }
 
