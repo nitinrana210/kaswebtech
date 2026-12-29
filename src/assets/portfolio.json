@@ -1,0 +1,539 @@
+{
+  "title": "Our Portfolio",
+  "heroDescription": "Explore Kaswebtech Solutions' portfolio — Landing Pages, Shopify, WordPress, Wix & Webflow projects across e-commerce, beauty, health, and more industries.",
+  "heading": "Browse Our Portfolio of Web Creations",
+  "intro": "This is just a small glimpse of our work. We have a much larger portfolio than what's shown here—we have many more projects in our collection, and we're constantly presenting new work with improved quality.",
+  "video": "/videos/portfolio-banner-6004a07a.mp4",
+  "poster": "/images/portfolio/portfolio-poster-920c7d52.jpg",
+  "filters": [
+    {
+      "category": "all",
+      "label": "All"
+    },
+    {
+      "category": "0",
+      "label": "Landing Page"
+    },
+    {
+      "category": "1",
+      "label": "Shopify Design"
+    },
+    {
+      "category": "2",
+      "label": "Wix Website"
+    },
+    {
+      "category": "3",
+      "label": "Webflow"
+    },
+    {
+      "category": "4",
+      "label": "WordPress"
+    },
+    {
+      "category": "5",
+      "label": "E-Commerce"
+    },
+    {
+      "category": "6",
+      "label": "Automation"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Help Your Dog Look More Like Themselves Again",
+      "image": "/images/home/petsmont-4ec35129.png",
+      "alt": "Help Your Dog Look More Like Themselves Again",
+      "categories": [
+        "0",
+        "5"
+      ],
+      "tags": [
+        "Landing Page"
+      ],
+      "href": "https://try.petsmont.com/bg-r/?nocache",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Investment expertise on your side of the table",
+      "image": "/images/home/surestone-bd65f3a9.png",
+      "alt": "Investment expertise on your side of the table",
+      "categories": [
+        "0",
+        "5"
+      ],
+      "tags": [
+        "Landing Page"
+      ],
+      "href": "https://surestone.com.au/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Nos Gummies contre les douleurs  menstruelles",
+      "image": "/images/home/smiles-for-kids-c0d04d05.png",
+      "alt": "Nos Gummies contre les douleurs  menstruelles",
+      "categories": [
+        "0",
+        "5"
+      ],
+      "tags": [
+        "Landing Page"
+      ],
+      "href": "https://smilesforkids.smilecareonline.com/kids-first-visit/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Your Child's First Dentist Visit in Cumming & Norcross",
+      "image": "/images/home/sinko-pets-17e907d2.png",
+      "alt": "Your Child's First Dentist Visit in Cumming & Norcross",
+      "categories": [
+        "0"
+      ],
+      "tags": [
+        "Landing Page"
+      ],
+      "href": "https://sinkopets.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "A REMINDER TO KEEP BECOMING",
+      "image": "/images/home/wrong-timeline-d9fe0675.png",
+      "alt": "A REMINDER TO KEEP BECOMING",
+      "categories": [
+        "1",
+        "5"
+      ],
+      "tags": [
+        "Shopify Design"
+      ],
+      "href": "https://wrongtimeline.co/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "coluri",
+      "image": "/images/home/coluri-b25f3357.png",
+      "alt": "coluri",
+      "categories": [
+        "1",
+        "5"
+      ],
+      "tags": [
+        "Shopify Design"
+      ],
+      "href": "https://coluri.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Effortlessly ElevateYour Photography",
+      "image": "/images/home/g-presets-29d17b7c.png",
+      "alt": "Effortlessly ElevateYour Photography",
+      "categories": [
+        "1",
+        "5"
+      ],
+      "tags": [
+        "Shopify Design"
+      ],
+      "href": "https://gpresets.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Your new ritual",
+      "image": "/images/home/solara-cacao-1d27c7b3.png",
+      "alt": "Your new ritual",
+      "categories": [
+        "1",
+        "5"
+      ],
+      "tags": [
+        "Shopify Design"
+      ],
+      "href": "https://solaracacao.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "One-Touch Care – The Easiest Suncream to Keep You Protected All Day",
+      "image": "/images/portfolio/one-touch-care-the-easiest-suncream-to-keep-you-protected-all-day-7e20317a.png",
+      "alt": "One-Touch Care – The Easiest Suncream to Keep You Protected All Day",
+      "categories": [
+        "2",
+        "5"
+      ],
+      "tags": [
+        "Wix Website"
+      ],
+      "href": "https://www.bymskin.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Tesylate — paving the way for effortless, empowered business management.",
+      "image": "/images/home/tesylate-3fdf9ce9.png",
+      "alt": "Tesylate — paving the way for effortless, empowered business management.",
+      "categories": [
+        "2",
+        "5"
+      ],
+      "tags": [
+        "Wix Website"
+      ],
+      "href": "https://tesylate.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Discover the Essence of Modern Beauty – Services, Academy, Bridal & Shop",
+      "image": "/images/home/beauty-studio-034037ff.png",
+      "alt": "Discover the Essence of Modern Beauty – Services, Academy, Bridal & Shop",
+      "categories": [
+        "2",
+        "5"
+      ],
+      "tags": [
+        "Wix Website"
+      ],
+      "href": "https://samkharadzeggg.wixsite.com/my-site-5",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "The Gods of God’s Own Country: Humble in Life, Boundless in Spirit",
+      "image": "/images/home/theyyam-73af940b.png",
+      "alt": "The Gods of God’s Own Country: Humble in Life, Boundless in Spirit",
+      "categories": [
+        "2",
+        "5"
+      ],
+      "tags": [
+        "Wix Website"
+      ],
+      "href": "https://www.theyyam.us/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Medical Device Components and Lighteum Rebrand as Lighteum Medical",
+      "image": "/images/portfolio/medical-device-components-and-lighteum-rebrand-as-lighteum-medica-15acd0a8.png",
+      "alt": "Medical Device Components and Lighteum Rebrand as Lighteum Medical",
+      "categories": [
+        "3",
+        "5",
+        "6"
+      ],
+      "tags": [
+        "Webflow"
+      ],
+      "href": "https://www.lighteum.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Unlimited bandwidth, high-speed servers, and no logs ever!",
+      "image": "/images/home/vpn-super-2e532704.png",
+      "alt": "Unlimited bandwidth, high-speed servers, and no logs ever!",
+      "categories": [
+        "3",
+        "5",
+        "6"
+      ],
+      "tags": [
+        "Webflow"
+      ],
+      "href": "https://www.vpnsuper.site/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Your customer messaging, powered by the platforms we connect",
+      "image": "/images/home/wired-messenger-2325119d.png",
+      "alt": "Your customer messaging, powered by the platforms we connect",
+      "categories": [
+        "3",
+        "5"
+      ],
+      "tags": [
+        "Webflow"
+      ],
+      "href": "https://www.wiredmessenger.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Live & Recorded Sessions. Bilingual platform. Trusted by thousands of Arab families.",
+      "image": "/images/home/mozakrah-68a502af.png",
+      "alt": "Live & Recorded Sessions. Bilingual platform. Trusted by thousands of Arab families.",
+      "categories": [
+        "3",
+        "5",
+        "6"
+      ],
+      "tags": [
+        "Webflow"
+      ],
+      "href": "https://www.mozakrah.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Brandfy is the branding assistant for designers",
+      "image": "/images/home/brandfy-a1aa93b3.png",
+      "alt": "Brandfy is the branding assistant for designers",
+      "categories": [
+        "3",
+        "5"
+      ],
+      "tags": [
+        "Webflow"
+      ],
+      "href": "https://brandfy.ai/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "where Kids Discover SPort",
+      "image": "/images/home/minisport-e961122a.png",
+      "alt": "where Kids Discover SPort",
+      "categories": [
+        "3",
+        "5"
+      ],
+      "tags": [
+        "Webflow"
+      ],
+      "href": "https://www.minisport.tw/en-tw",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Salling & Co.: Crafting Contextual Architecture with Seamless Collaboration",
+      "image": "/images/portfolio/salling-co-crafting-contextual-architecture-with-seamless-collabo-551d5d48.png",
+      "alt": "Salling & Co.: Crafting Contextual Architecture with Seamless Collaboration",
+      "categories": [
+        "3",
+        "5",
+        "6"
+      ],
+      "tags": [
+        "Webflow"
+      ],
+      "href": "https://www.salling.co/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Platform Rebels:-Your Marketplace. Our Mission.",
+      "image": "/images/home/platform-rebels-ec8d03d9.png",
+      "alt": "Platform Rebels:-Your Marketplace. Our Mission.",
+      "categories": [
+        "4",
+        "5"
+      ],
+      "tags": [
+        "WordPress"
+      ],
+      "href": "https://platformrebels.nl/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Branded Stickers That Leave a Lasting Impression",
+      "image": "/images/home/brandlift-9bf28c59.png",
+      "alt": "Branded Stickers That Leave a Lasting Impression",
+      "categories": [
+        "4",
+        "5"
+      ],
+      "tags": [
+        "WordPress"
+      ],
+      "href": "https://brandlift.com.au/new-landing-page/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Finally! A Simple 3 Month System To Help Woman!",
+      "image": "/images/portfolio/finally-a-simple-3-month-system-to-help-woman-d665d908.png",
+      "alt": "Finally! A Simple 3 Month System To Help Woman!",
+      "categories": [
+        "4",
+        "5"
+      ],
+      "tags": [
+        "WordPress"
+      ],
+      "href": "https://www.rejuvit.co/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Full-SpectrumPrinting & Advertising Partner",
+      "image": "/images/home/leadergate-823e51d6.png",
+      "alt": "Full-SpectrumPrinting & Advertising Partner",
+      "categories": [
+        "4",
+        "5"
+      ],
+      "tags": [
+        "WordPress"
+      ],
+      "href": "https://leadergate.ae/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Keene, NH's Premier Remodeling Contractor",
+      "image": "/images/home/finley-construction-c3698055.png",
+      "alt": "Keene, NH's Premier Remodeling Contractor",
+      "categories": [
+        "4",
+        "5"
+      ],
+      "tags": [
+        "WordPress"
+      ],
+      "href": "https://finleyconstruction.us/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Struggling with bloating, puffiness, or sagging skin?",
+      "image": "/images/home/the-wellness-remedy-shop-e6318839.png",
+      "alt": "Struggling with bloating, puffiness, or sagging skin?",
+      "categories": [
+        "5"
+      ],
+      "tags": [
+        "E-Commerce"
+      ],
+      "href": "https://thewellnessremedyshop.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Aurelskin — High-quality, skin-loving beauty essentials.",
+      "image": "/images/portfolio/aurelskin-high-quality-skin-loving-beauty-essentials-7c3c614a.png",
+      "alt": "Aurelskin — High-quality, skin-loving beauty essentials.",
+      "categories": [
+        "5"
+      ],
+      "tags": [
+        "E-Commerce"
+      ],
+      "href": "https://reliablehustler.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Kyro Fashion — Stylish fabric, lasting comfort",
+      "image": "/images/home/kyro-fashion-d1d9b837.png",
+      "alt": "Kyro Fashion — Stylish fabric, lasting comfort",
+      "categories": [
+        "5"
+      ],
+      "tags": [
+        "E-Commerce"
+      ],
+      "href": "https://ruvasports.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Deshedding Brush For Dogs & Cats",
+      "image": "/images/home/sinko-pets-17e907d2.png",
+      "alt": "Deshedding Brush For Dogs & Cats",
+      "categories": [
+        "5"
+      ],
+      "tags": [
+        "E-Commerce"
+      ],
+      "href": "https://sinkopets.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "X-Liso — Beautiful Hair Starts with Better Care",
+      "image": "/images/portfolio/x-liso-beautiful-hair-starts-with-better-care-c5d9c29a.png",
+      "alt": "X-Liso — Beautiful Hair Starts with Better Care",
+      "categories": [
+        "5"
+      ],
+      "tags": [
+        "E-Commerce"
+      ],
+      "href": "https://x-liso.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Clean Energy, Zero Crash — The Smarter Coffee Alternative",
+      "image": "/images/portfolio/clean-energy-zero-crash-the-smarter-coffee-alternative-d41c56d2.png",
+      "alt": "Clean Energy, Zero Crash — The Smarter Coffee Alternative",
+      "categories": [
+        "5"
+      ],
+      "tags": [
+        "E-Commerce"
+      ],
+      "href": "https://gainkitchen.de/pages/focusbrew",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Trust the Hustle. Celebrate the Moment — success is more.",
+      "image": "/images/portfolio/trust-the-hustle-celebrate-the-moment-success-is-more-2f2f79b8.png",
+      "alt": "Trust the Hustle. Celebrate the Moment — success is more.",
+      "categories": [
+        "5"
+      ],
+      "tags": [
+        "E-Commerce"
+      ],
+      "href": "https://reliablehustler.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Nos Gummies contre les douleurs  menstruelles",
+      "image": "/images/portfolio/nos-gummies-contre-les-douleurs-menstruelles-e1338afc.png",
+      "alt": "Nos Gummies contre les douleurs  menstruelles",
+      "categories": [
+        "5"
+      ],
+      "tags": [
+        "E-Commerce"
+      ],
+      "href": "https://www.shyshy-gummies.com/",
+      "linkLabel": "Visit Website ↗",
+      "description": ""
+    },
+    {
+      "title": "Airtable to Shopify Automation",
+      "image": "/images/home/airtable-to-shopify-4680c68c.png",
+      "alt": "Airtable to Shopify Automation",
+      "categories": [
+        "6"
+      ],
+      "tags": [
+        "Automation"
+      ],
+      "href": "https://cdn.prod.website-files.com/68a584c9708802e5f35003d8/6ad0842ea55c90405e630454_image%20(47).png",
+      "linkLabel": "View Workflow ↗",
+      "description": ""
+    }
+  ],
+  "ctaLabel": "Let’s Work Together",
+  "ctaTitle": "What would you like to build next?",
+  "ctaLink": "https://kaswebtechsolutions.com/contact-us",
+  "ctaLinkLabel": "Start Your Project →",
+  "ctaLead": "What would you like ",
+  "ctaAccent": "to build next?"
+}

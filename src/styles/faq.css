@@ -1,0 +1,184 @@
+/* Shared FAQ design used by Home, Industrial Trainings and Apps. */
+
+.kas-faq {
+  color: var(--color-ink);
+  background-color: var(--color-white);
+  padding-top: 0;
+  padding-bottom: clamp(44px, 5.3vw, 76px);
+  font-family: Helvetica;
+}
+
+.kas-faq__panel {
+  background-color: var(--color-surface-warm);
+  background-image: radial-gradient(circle at 6% 100%, var(--color-faq-panel-surface), var(--color-transparent) 58%);
+  border: 1px solid var(--color-faq-panel-border);
+  border-radius: clamp(22px, 3vw, 34px);
+  grid-template-rows: auto;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  align-items: start;
+  gap: clamp(28px, 5vw, 76px);
+  width: 90%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 36px clamp(28px, 4.8vw, 72px);
+  display: block;
+}
+
+.kas-faq__title {
+  color: var(--color-ink);
+  text-align: center;
+  letter-spacing: -.06em;
+  max-width: 100%;
+  margin: 0 0 10px;
+  font-size: clamp(36px, 3.85vw, 64px);
+  font-weight: 800;
+  line-height: 1.06;
+}
+
+.kas-faq-accent {
+  color: var(--theme-accent-primary);
+  -webkit-text-stroke-color: var(--theme-accent-primary);
+}
+
+.kas-faq__intro {
+  color: var(--color-text-services);
+  text-align: center;
+  max-width: 100%;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.kas-faq__items {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 14px;
+  min-width: 0;
+  margin-top: 24px;
+  display: flex;
+}
+
+.kas-faq__item {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-faq-item-border);
+  border-radius: 14px;
+  flex: 48%;
+  min-width: 0;
+}
+
+.kas-faq__question {
+  color: var(--color-ink);
+  letter-spacing: -.015em;
+  cursor: pointer;
+  border-radius: 13px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 13px;
+  min-height: 58px;
+  padding: 10px 15px 10px 18px;
+  font-size: clamp(15px, 1.35vw, 18px);
+  font-weight: 700;
+  line-height: 1.3;
+  list-style: none;
+  display: flex;
+}
+
+.kas-faq__question:hover {
+  background-color: var(--color-faq-question-hover-surface);
+}
+
+.kas-faq__question:focus {
+  outline-color: revert;
+  outline-offset: revert;
+  outline-style: revert;
+  outline-width: revert;
+}
+
+.kas-faq__icon {
+  width: 32px;
+  height: 32px;
+  color: var(--theme-accent-primary);
+  background-color: var(--color-faq-icon-surface);
+  border-radius: 50%;
+  flex: 0 0 32px;
+  justify-content: center;
+  align-items: center;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1;
+  display: flex;
+}
+
+.kas-faq__answer {
+  color: var(--color-text-services);
+  border-top: 1px solid var(--color-faq-answer-border);
+  margin: 0 18px;
+  padding: 8px 0 12px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+@media screen and (max-width: 991px) {
+
+  .kas-faq__panel {
+    grid-template-rows: auto;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .kas-faq__title {
+    max-width: 25ch;
+  }
+
+  .kas-faq__intro {
+    max-width: 55ch;
+  }
+}
+
+@media screen and (max-width: 767px) {
+
+  .kas-faq__panel {
+    gap: 22px;
+    padding: 24px 17px;
+  }
+
+  .kas-faq__title {
+    margin-bottom: 14px;
+    font-size: clamp(32px, 8.7vw, 44px);
+  }
+
+  .kas-faq__item {
+    flex-basis: 100%;
+  }
+
+  .kas-faq__question {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .kas-faq__answer {
+    margin-left: 13px;
+    margin-right: 13px;
+  }
+}
+
+
+
+.kas-faq .kas-faq__item[open] { border-color: var(--color-border-faq-open); }
+.kas-faq .kas-faq__item[open] .kas-faq__icon {
+  background-color: var(--color-accent);
+  color: var(--color-ink);
+  font-size: 0;
+}
+.kas-faq .kas-faq__item[open] .kas-faq__icon::before {
+  content: "−";
+  font-size: 23px;
+  line-height: 1;
+}
+.kas-faq {
+  text-align: left;
+}
+.kas-faq__question::-webkit-details-marker {
+  display: none;
+}

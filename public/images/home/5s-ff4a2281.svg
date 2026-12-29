@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" aria-hidden="true"><style>.nr-adv-artwork{animation:nr-adv-float 4.5s ease-in-out infinite alternate;animation-delay:-3s}
+@keyframes nr-adv-float{to{translate:0 -8px}}
+.nr-adv-needle{transform-origin:120px 127px;animation:nr-adv-rev 4s ease-in-out infinite alternate}
+@keyframes nr-adv-rev{0%,15%{transform:rotate(-32deg)}75%,100%{transform:rotate(15deg)}}
+.nr-adv-pointer{animation:nr-adv-pointer 3s ease-in-out infinite alternate}
+@keyframes nr-adv-pointer{to{translate:-12px -9px}}
+.nr-adv-dot{animation:nr-adv-bounce 1.7s ease-in-out infinite}
+@keyframes nr-adv-bounce{0%,60%,100%{translate:0 0}30%{translate:0 -8px}}@media(prefers-reduced-motion:reduce){*{animation:none}}</style><defs><linearGradient id="nr-adv-sky" x2=".25" y2="1"><stop stop-color="#a4ddff"/><stop offset=".48" stop-color="#3e8fff"/><stop offset="1" stop-color="#1144c1"/></linearGradient></defs>
+<g class="nr-adv-artwork" style="filter:drop-shadow(0 10px 7px #114fa93d)"><g transform="rotate(-12 120 100)"><path id="nr-adv-chat" d="M34 78Q34 23 92 23H151Q207 23 207 79Q207 141 150 141H109L62 168 69 136Q34 125 34 78" fill="#133bb2" transform="translate(0 9)"/><path d="M34 78Q34 23 92 23H151Q207 23 207 79Q207 141 150 141H109L62 168 69 136Q34 125 34 78" fill="url(#nr-adv-sky)"/>
+<g fill="white"><circle class="nr-adv-dot" cx="85" cy="84" r="11"/><circle class="nr-adv-dot" style="animation-delay:.18s" cx="121" cy="84" r="11"/><circle class="nr-adv-dot" style="animation-delay:.36s" cx="157" cy="84" r="11"/></g></g><circle cx="184" cy="143" r="33" fill="#fff"/><path d="M168 143l11 11 22-24" fill="none" stroke="#276ef3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

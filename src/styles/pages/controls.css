@@ -1,0 +1,53 @@
+﻿.reference-page [hidden] { display: none !important; }
+.reference-page button { font-family: inherit; }
+.reference-page .reference-carousel { min-width: 0; }
+.reference-page :is(#training-courses, #training-benefits) .nr-learn-coursegrid.reference-carousel,
+.reference-page--apps .nr-apps-services .nr-apps-service-grid.reference-carousel {
+  display: block;
+  overflow: hidden;
+  scroll-snap-type: none;
+  gap: 0;
+  touch-action: pan-y;
+}
+.reference-page :is(#training-courses, #training-benefits) .nr-learn-coursegrid.reference-carousel > .swiper-wrapper,
+.reference-page--apps .nr-apps-services .nr-apps-service-grid.reference-carousel > .swiper-wrapper {
+  display: flex;
+  flex: none;
+  width: 100%;
+  gap: 0;
+  padding: 0;
+  align-items: stretch;
+}
+.reference-page .reference-carousel .swiper-slide { height: auto; flex-shrink: 0; }
+.reference-page #training-courses .reference-carousel .swiper-slide { width: calc(40% - 16px); }
+.reference-page #training-benefits .reference-carousel .swiper-slide { width: calc(31.25% - 18.75px); }
+.reference-page--apps .reference-carousel .swiper-slide { width: calc(31.25% - 16.875px); }
+.reference-page .reference-carousel .swiper-slide > :is(div, article) { width: 100%; height: 100%; max-width: none; }
+.reference-page .nr-blog-hero-slider { width: 100%; }
+.reference-page .nr-blog-hero-slider .swiper-slide { height: auto; }
+.reference-page .nr-blog-hero-slider .nr-blog-feature { margin: 0; }
+.reference-page button:is(.nr-blog-reset, .kas-ab2-stack-control, .kas-ab2-motion-control) { border: 0; cursor: pointer; }
+.reference-page .nr-blog-empty button { background: var(--color-apps-hero-surface-3); padding: 0; }
+.reference-page .k3-office-map { position: relative; }
+.reference-page #offline-office { padding: 32px; background: var(--color-surface-cream); }
+@media (max-width: 991px) {
+  .reference-page :is(#training-courses, #training-benefits) .reference-carousel .swiper-slide { width: calc(50% - 10px); }
+  .reference-page--apps .reference-carousel .swiper-slide { width: calc(50% - 9px); }
+}
+@media (max-width: 767px) {
+  .reference-page :is(#training-courses, #training-benefits) .reference-carousel .swiper-slide,
+  .reference-page--apps .reference-carousel .swiper-slide { width: 100%; }
+}
+
+/* Match the reference's shared Webflow form and inline icon defaults. */
+.reference-page .w-form-done { display: none; }
+.reference-page .kas-direction-icon { display: inline-block; width: 1.1em; height: 1.1em; vertical-align: -.19em; flex: none; color: inherit; pointer-events: none; }
+.reference-page .nr-staff-link-arrow .kas-direction-icon { vertical-align: middle; }
+.reference-page--industrial-trainings textarea.input.w-input { height: 120px; }
+.reference-page--contact-us textarea.k3-message.w-input { height: auto; }
+.reference-page--contact-us select.w-select { display: block; }
+.page-loading { min-height: 100vh; display: grid; place-items: center; font-family: Helvetica, Arial, sans-serif; color: var(--color-ink); }
+
+.reference-page :is(.nr-blog-empty, .nr-apps-empty):not([hidden]) { display: block; }
+
+.reference-page :is(button, input[type="submit"]) { font-weight: 400; }

@@ -1,0 +1,53 @@
+/* Layout and visuals only. Swiper owns every slider's movement and gestures. */
+#nr-studio-home .kas-hero-swiper {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+#nr-studio-home .kas-hero-swiper .swiper-slide { height: auto; }
+#nr-studio-home .nr-labs .nr-nav,
+#nr-studio-home .nr-labs .nr-pause { z-index: 5; }
+
+#nr-studio-home .nr-fan-enabled .nr-expertise-grid { --nr-screen: 100vw; }
+#nr-studio-home .kas-service-swiper {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  --swiper-wrapper-transition-timing-function: cubic-bezier(.2,.75,.25,1);
+}
+#nr-studio-home .kas-service-slide {
+  width: min(79vw, clamp(312px, 24vw, 366px));
+  height: var(--nr-size, auto);
+}
+#nr-studio-home .nr-fan-enabled .kas-service-slide > .nr-expertise-card {
+  box-sizing: border-box;
+  position: relative;
+  top: auto;
+  left: auto;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: var(--nr-size, auto);
+  margin: 0;
+  border-radius: 22px;
+  transform-origin: center;
+  box-shadow: 0 9px 30px var(--color-expertise-card-shadow-2);
+  text-decoration: none;
+  -webkit-user-drag: none;
+  transition-property: transform, box-shadow;
+  transition-timing-function: cubic-bezier(.2,.75,.25,1);
+}
+#nr-studio-home .kas-service-swiper .swiper-wrapper { align-items: flex-start; }
+
+#nr-studio-home .kas-project-swiper {
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+}
+#nr-studio-home .kas-project-swiper .swiper-wrapper { align-items: stretch; }
+#nr-studio-home .kas-project-swiper .nr-portfolio-card { box-sizing: border-box; }
+
+@media (max-width: 600px) {
+  #nr-studio-home .kas-service-slide { width: min(81vw, 340px); }
+}

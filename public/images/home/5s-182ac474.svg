@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" aria-hidden="true"><style>.nr-adv-artwork{animation:nr-adv-float 4.5s ease-in-out infinite alternate;animation-delay:-0s}
+@keyframes nr-adv-float{to{translate:0 -8px}}
+.nr-adv-needle{transform-origin:120px 127px;animation:nr-adv-rev 4s ease-in-out infinite alternate}
+@keyframes nr-adv-rev{0%,15%{transform:rotate(-32deg)}75%,100%{transform:rotate(15deg)}}
+.nr-adv-pointer{animation:nr-adv-pointer 3s ease-in-out infinite alternate}
+@keyframes nr-adv-pointer{to{translate:-12px -9px}}
+.nr-adv-dot{animation:nr-adv-bounce 1.7s ease-in-out infinite}
+@keyframes nr-adv-bounce{0%,60%,100%{translate:0 0}30%{translate:0 -8px}}@media(prefers-reduced-motion:reduce){*{animation:none}}</style><defs><linearGradient id="nr-adv-jade" x2=".5" y2="1"><stop stop-color="#a8ffd7"/><stop offset=".5" stop-color="#1fd69d"/><stop offset="1" stop-color="#007956"/></linearGradient></defs>
+<g class="nr-adv-artwork" style="filter:drop-shadow(0 9px 6px #00785342)"><g transform="translate(105 99) rotate(-12)"><circle r="83" cy="7" fill="#027554"/><circle r="83" fill="url(#nr-adv-jade)"/><circle r="65" fill="#edfff9"/><circle r="51" fill="url(#nr-adv-jade)"/><circle r="36" fill="#edfff9"/><circle r="21" fill="url(#nr-adv-jade)"/></g>
+<path class="nr-adv-pointer" d="M119 100L218 134 180 147 204 177 186 191 162 161 143 195Z" fill="#11213a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></g></svg>

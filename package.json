@@ -1,0 +1,23 @@
+{
+  "name": "kaswbtech-solutions",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/generate-seo.mjs --source",
+    "dev": "vite",
+    "prebuild": "node scripts/generate-seo.mjs --source",
+    "build": "vite build",
+    "postbuild": "node scripts/generate-seo.mjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "swiper": "14.5.0"
+  }
+}

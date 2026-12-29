@@ -1,0 +1,992 @@
+@keyframes spin {
+  0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.reference-page--about-us .kas-ab2-shell {
+  margin-left: auto;
+  margin-right: auto;
+  width: calc(100% - clamp(34px, 10vw, 152px));
+  max-width: 1300px;
+  margin-inline: auto;
+}
+
+.reference-page--about-us .kas-ab2-section {
+  padding-block: clamp(46px, 6vw, 88px);
+}
+
+.reference-page--about-us .kas-ab2-section.kas-ab2-technologies {
+  background-image: linear-gradient(125deg, var(--color-ab2-technologies-surface), var(--color-ab2-technologies-surface-2) 62%, var(--color-ab2-technologies-surface-3));
+  border-top: 1px solid var(--color-ab2-technologies-border);
+  border-bottom: 1px solid var(--color-ab2-technologies-border);
+}
+
+.reference-page--about-us .kas-ab2-section-head {
+  text-align: center;
+  max-width: 670px;
+  margin: 0 auto clamp(23px, 3.5vw, 42px);
+}
+
+.reference-page--about-us .kas-ab2-section-head.kas-ab2-stack-heading {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.reference-page--about-us .kas-ab2-button {
+  color: var(--color-ab2-button-text);
+  white-space: nowrap;
+  background-color: var(--color-accent);
+  border: 1px solid var(--color-transparent);
+  border-radius: 999px;
+  justify-content: center;
+  align-items: center;
+  min-height: 45px;
+  padding: 11px 19px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.25;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.reference-page--about-us .kas-ab2-button:hover {
+  color: var(--color-white);
+  background-color: var(--color-accent);
+  box-shadow: 0 5px 12px var(--color-ab2-button-shadow);
+}
+
+.reference-page--about-us .kas-ab2-hero {
+  color: var(--color-white);
+  text-align: center;
+  isolation: isolate;
+  background-color: var(--color-ab2-hero-surface);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: clamp(420px, 43vw, 650px);
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.reference-page--about-us .kas-ab2-hero-media {
+  z-index: -3;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.reference-page--about-us .kas-ab2-hero-tint {
+  z-index: -2;
+  pointer-events: none;
+  mix-blend-mode: color;
+  background-image: linear-gradient(135deg, var(--color-accent), var(--color-ab2-hero-tint-surface), var(--color-ab2-hero-tint-surface-2));
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.reference-page--about-us .kas-ab2-hero-copy {
+  grid-column-gap: 17px;
+  grid-row-gap: 17px;
+  text-shadow: 0 3px 24px var(--color-ab2-hero-copy-shadow);
+  flex-direction: column;
+  justify-content: center;
+  place-items: center;
+  padding: 121px 0 70px;
+  display: flex;
+}
+
+.reference-page--about-us .kas-ab2-motion-control {
+  color: var(--color-white);
+  background-color: var(--color-ab2-motion-control-surface);
+  border: 1px solid var(--color-white-a53);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 43px;
+  height: 43px;
+  font-weight: 400;
+  display: grid;
+  position: absolute;
+  bottom: 23px;
+  right: clamp(17px, 5vw, 76px);
+}
+
+.reference-page--about-us .kas-ab2-split {
+  grid-row-gap: clamp(23px, 4vw, 62px);
+  grid-column-gap: clamp(23px, 4vw, 62px);
+  border-radius: clamp(16px, 2vw, 25px);
+  grid-template-rows: auto;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: clamp(22px, 4vw, 52px);
+  display: grid;
+}
+
+.reference-page--about-us .kas-ab2-eyebrow {
+  color: var(--color-accent);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.reference-page--about-us .kas-ab2-photo {
+  background-color: var(--color-ab2-photo-surface);
+  border: 7px solid var(--color-white);
+  border-radius: 19px;
+  margin: 0;
+  overflow: hidden;
+  transform: rotate(2deg);
+  box-shadow: 0 17px 42px var(--color-ab2-photo-shadow);
+}
+
+.reference-page--about-us .kas-ab2-values {
+  padding-top: 0;
+}
+
+.reference-page--about-us .kas-ab2-values-grid {
+  grid-row-gap: clamp(11px, 1.6vw, 23px);
+  grid-column-gap: clamp(11px, 1.6vw, 23px);
+  grid-template-rows: auto;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: grid;
+}
+
+.reference-page--about-us .kas-ab2-tile {
+  grid-column-gap: 10px;
+  grid-row-gap: 10px;
+  background-color: var(--color-ab2-tile-surface);
+  border-radius: 17px;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 249px;
+  padding: clamp(17px, 2.4vw, 30px);
+  display: flex;
+}
+
+.reference-page--about-us .kas-ab2-tile.kas-ab2-tile-rose {
+  background-color: var(--color-ab2-tile-rose-surface);
+}
+
+.reference-page--about-us .kas-ab2-tile.kas-ab2-tile-lilac {
+  background-color: var(--color-surface-lavender);
+}
+
+.reference-page--about-us .kas-ab2-tile.kas-ab2-tile-peach {
+  background-color: var(--color-ab2-tile-peach-surface);
+}
+
+.reference-page--about-us .kas-ab2-contact-section {
+  padding: 0 0 clamp(44px, 6vw, 80px);
+}
+
+.reference-page--about-us .kas-ab2-contact {
+  grid-column-gap: 23px;
+  grid-row-gap: 23px;
+  color: var(--color-white);
+  background-color: var(--color-ab2-contact-surface);
+  background-image: radial-gradient(at 98% 134%, var(--color-ab2-contact-surface-2) 0, var(--color-transparent) 58%);
+  border-radius: 21px;
+  justify-content: space-between;
+  align-items: center;
+  padding: clamp(23px, 5vw, 62px);
+  display: flex;
+}
+
+.reference-page--about-us .kas-ab2-about-panel {
+  grid-column-gap: clamp(26px, 5vw, 73px);
+  grid-row-gap: clamp(26px, 5vw, 73px);
+  background-image: linear-gradient(132deg, var(--color-ab2-about-panel-surface), var(--color-ab2-about-panel-surface-2));
+  padding: clamp(21px, 3.8vw, 57px);
+}
+
+.reference-page--about-us .kas-ab2-values-head {
+  grid-column-gap: 22px;
+  grid-row-gap: 22px;
+  text-align: left;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 22px;
+  max-width: none;
+  display: flex;
+}
+
+.reference-page--about-us .kas-ab2-process {
+  grid-row-gap: 0;
+  grid-column-gap: 0;
+  margin: 18px 0 0;
+  display: grid;
+}
+
+.reference-page--about-us .kas-ab2-work-preview {
+  aspect-ratio: 1.27;
+  isolation: isolate;
+  background-image: radial-gradient(at 89% 9%, var(--color-ab2-work-preview-surface), var(--color-transparent) 63%), linear-gradient(135deg, var(--color-ab2-work-preview-surface-2), var(--color-ab2-work-preview-surface-3));
+  border-radius: 19px;
+  min-height: 320px;
+  position: relative;
+  overflow: hidden;
+}
+
+.reference-page--about-us .kas-ab2-work-shot {
+  background-color: var(--color-white);
+  border: 5px solid var(--color-white);
+  border-radius: 12px;
+  margin: 0;
+  position: absolute;
+  overflow: hidden;
+  box-shadow: 0 16px 33px var(--color-ab2-work-shot-shadow);
+}
+
+.reference-page--about-us .kas-ab2-work-shot-main {
+  background-color: var(--color-white);
+  width: 74%;
+  height: 69%;
+  margin: 0;
+  top: 11%;
+  left: 8%;
+  transform: rotate(-5deg);
+}
+
+.reference-page--about-us .kas-ab2-work-shot-secondary {
+  background-color: var(--color-white);
+  width: 50%;
+  height: 43%;
+  margin: 0;
+  bottom: 13%;
+  right: 6%;
+  transform: rotate(7deg);
+}
+
+.reference-page--about-us .kas-ab2-work-link {
+  z-index: 1;
+  color: var(--color-white);
+  background-color: var(--color-accent);
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-size: 13px;
+  font-weight: 400;
+  text-decoration: none;
+  position: absolute;
+  bottom: 13px;
+  left: 16px;
+}
+
+.reference-page--about-us .kas-ab2-work-link:hover {
+  color: var(--color-white);
+}
+
+.reference-page--about-us .kas-ab2-stack-heading {
+  grid-column-gap: 16px;
+  grid-row-gap: 16px;
+  text-align: left;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  max-width: none;
+  margin-bottom: 24px;
+  display: flex;
+}
+
+.reference-page--about-us .kas-ab2-stack-control {
+  color: var(--color-ink-heading);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-ab2-stack-control-border);
+  border-radius: 99px;
+  flex: none;
+  justify-content: center;
+  align-items: center;
+  min-height: 38px;
+  padding: 6px 13px;
+  font-family: Helvetica;
+  font-size: 13px;
+  font-weight: 400;
+  display: flex;
+}
+
+.reference-page--about-us .kas-ab2-stack-control:hover {
+  color: var(--color-accent);
+}
+
+.reference-page--about-us .kas-ab2-stack-band {
+  grid-column-gap: 12px;
+  grid-row-gap: 12px;
+  grid-template-rows: auto;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 12px;
+  display: grid;
+}
+
+.reference-page--about-us .kas-ab2-stack-row {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, var(--color-transparent), var(--color-black) 3% 97%, var(--color-transparent));
+  mask-image: linear-gradient(90deg, var(--color-transparent), var(--color-black) 3% 97%, var(--color-transparent));
+}
+
+.reference-page--about-us .kas-ab2-stack-group {
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  column-gap: 12px;
+  margin: 0;
+  padding: 0 12px 0 0;
+  list-style-type: none;
+  display: flex;
+}
+
+.reference-page--about-us .kas-ab2-stack-copy {
+  display: flex;
+}
+
+.reference-page--about-us .kas-ab2 {
+  color: var(--color-ink-heading);
+  background-color: var(--color-white);
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  position: relative;
+}
+
+.reference-page--about-us .kas-ab2-about-poster {
+  z-index: -3;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.reference-page--about-us .kas-ab2-hero-kicker {
+  color: var(--color-accent);
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  margin-top: 0;
+  margin-bottom: 1px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.reference-page--about-us .kas-ab2-about {
+  scroll-margin-top: 20px;
+}
+
+.reference-page--about-us .kas-ab2-stack-track {
+  gap: 0;
+  width: max-content;
+  display: flex;
+}
+
+.reference-page--about-us .kas-ab2-hero-shade {
+  z-index: -1;
+  pointer-events: none;
+  background-image: linear-gradient(var(--color-ab2-hero-shade-surface), var(--color-transparent) 34% 68%, var(--color-ab2-hero-shade-surface-2)), radial-gradient(var(--color-ab2-hero-shade-surface-3) 8%, var(--color-ab2-hero-shade-surface-4) 45%, var(--color-transparent) 88%);
+  position: absolute;
+  inset: 0;
+}
+
+.reference-page--about-us .kas-ab2-title {
+  color: var(--color-white);
+  letter-spacing: -.057em;
+  text-wrap: balance;
+  max-width: 16ch;
+  margin: 0;
+  font-size: 5.2vw;
+  font-weight: 400;
+  line-height: 1.03;
+}
+
+.reference-page--about-us .kas-ab2-heading {
+  color: var(--color-ink-heading);
+  text-align: left;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+  margin: 0;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1.04;
+}
+
+.reference-page--about-us .kas-ab2-heading.nr-heading-centr {
+  text-align: center;
+}
+
+.reference-page--about-us .kas-ab2-values-title {
+  color: var(--color-ink-heading);
+  letter-spacing: -.055em;
+  text-wrap: balance;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  font-size: clamp(33px, 4.2vw, 57px);
+  font-weight: 800;
+  line-height: 1.04;
+  display: block;
+}
+
+.reference-page--about-us .kas-ab2-contact-title {
+  color: var(--color-white);
+  letter-spacing: -.055em;
+  text-wrap: balance;
+  margin: 0;
+  font-size: clamp(33px, 4.2vw, 57px);
+  font-weight: 800;
+  line-height: 1.04;
+}
+
+.reference-page--about-us .kas-ab2-accent {
+  color: var(--color-accent);
+}
+
+.reference-page--about-us .kas-ab2-hero-line {
+  color: var(--color-white);
+  max-width: 780px;
+  margin: 0;
+  font-size: clamp(16px, 1.4vw, 19px);
+}
+
+.reference-page--about-us .kas-ab2-description {
+  color: var(--color-ab2-description-text);
+  text-align: left;
+  margin: 12px 0 0;
+}
+
+.reference-page--about-us .kas-ab2-description.nr-text-center {
+  text-align: center;
+}
+
+.reference-page--about-us .kas-ab2-contact-line {
+  color: var(--color-ab2-contact-line-text);
+  max-width: 470px;
+  margin: 10px 0 0;
+}
+
+.reference-page--about-us .kas-ab2-intro-photo {
+  object-fit: cover;
+  aspect-ratio: 1.61;
+  object-position: center;
+  width: 100%;
+  height: 250px;
+  display: block;
+}
+
+.reference-page--about-us .kas-ab2-tile-art {
+  object-fit: contain;
+  width: 70px;
+  height: 70px;
+  display: block;
+}
+
+.reference-page--about-us .kas-ab2-tile-heading {
+  letter-spacing: -.035em;
+  margin: 5px 0 0;
+  font-size: 21px;
+  font-weight: var(--font-weight-card-heading);
+  line-height: 1.12;
+}
+
+.reference-page--about-us .kas-ab2-tile-line {
+  color: var(--color-ab2-tile-line-text);
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.reference-page--about-us .kas-ab2-stack-chip {
+  color: var(--color-ab2-stack-chip-text);
+  white-space: nowrap;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-ab2-stack-chip-border);
+  border-radius: 12px;
+  flex-grow: 0;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  column-gap: 7px;
+  min-width: 121px;
+  height: 60px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 750;
+  display: flex;
+}
+
+.reference-page--about-us .kas-ab2-stack-logo {
+  object-fit: contain;
+  width: auto;
+  max-width: 104px;
+  height: auto;
+  max-height: 31px;
+  display: block;
+}
+
+.reference-page--about-us .kas-ab2-stack-icon {
+  object-fit: contain;
+  width: 25px;
+  height: 25px;
+  display: block;
+}
+
+.reference-page--about-us .kas-ab2-process-title {
+  letter-spacing: -.015em;
+  font-weight: 800;
+}
+
+.reference-page--about-us .kas-ab2-process-description {
+  color: var(--color-ab2-description-text);
+  margin: 2px 0 0;
+  font-size: 15px;
+}
+
+.reference-page--about-us .kas-ab2-project-image {
+  object-fit: cover;
+  object-position: 50% 14%;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.reference-page--about-us .abx-section {
+  color: var(--color-ink-heading);
+  width: 92%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 4vw;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.reference-page--about-us .abx-list {
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 26px;
+  padding-left: 0;
+  list-style-type: none;
+  display: flex;
+}
+
+.reference-page--about-us .abx-skill {
+  grid-column-gap: 10px;
+  grid-row-gap: 10px;
+  background-color: var(--color-abx-skill-surface);
+  border-radius: 16px;
+  flex-grow: 1;
+  flex-basis: 30%;
+  align-items: center;
+  padding: 22px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 135%;
+  display: flex;
+}
+
+.reference-page--about-us .abx-actions {
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: stretch;
+  row-gap: 12px;
+  display: flex;
+}
+
+.reference-page--about-us .abx-team {
+  color: var(--color-white);
+  text-align: center;
+  border: 1px solid var(--color-white);
+  border-radius: 999px;
+  padding: 13px 20px;
+  font-size: 15px;
+  font-weight: 400;
+  text-decoration: none;
+  display: block;
+}
+
+.reference-page--about-us .abx-team:hover {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.reference-page--about-us .abx-js {
+  color: var(--color-ink-heading);
+  background-color: var(--color-abx-js-surface);
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  min-width: 152px;
+  padding: 16px 20px;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+}
+
+.reference-page--about-us .nr-leadership {
+  color: var(--color-ink-heading);
+  width: 90%;
+  max-width: 1300px;
+  margin: 0 auto clamp(42px, 5vw, 72px);
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.reference-page--about-us .nr-leadership-panel {
+  grid-column-gap: 5%;
+  grid-row-gap: 5%;
+  background-color: var(--color-leadership-panel-surface);
+  border-radius: 26px;
+  align-items: center;
+  padding: 4%;
+  display: flex;
+}
+
+.reference-page--about-us .nr-leadership-profile {
+  text-align: center;
+  background-color: var(--color-white);
+  border-radius: 20px;
+  width: 31%;
+  padding: 36px 14px;
+}
+
+.reference-page--about-us .nr-leadership-portrait {
+  object-fit: cover;
+  border: 5px solid var(--color-leadership-portrait-border);
+  border-radius: 50%;
+  width: 116px;
+  height: 116px;
+}
+
+.reference-page--about-us .nr-leadership-name {
+  letter-spacing: -.045em;
+  margin: 18px 0 6px;
+  font-size: clamp(24px, 2.2vw, 32px);
+  font-weight: var(--font-weight-card-heading);
+  line-height: 115%;
+}
+
+.reference-page--about-us .nr-leadership-role {
+  color: var(--color-leadership-role-text);
+  margin: 0 0 22px;
+  font-size: 14px;
+  line-height: 145%;
+}
+
+.reference-page--about-us .nr-leadership-link {
+  color: var(--color-white);
+  background-color: var(--color-accent);
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.reference-page--about-us .nr-leadership-link:hover {
+  background-color: var(--color-ink-heading);
+}
+
+.reference-page--about-us .nr-leadership-story {
+  width: 64%;
+}
+
+.reference-page--about-us .nr-leadership-title {
+  letter-spacing: -.05em;
+  margin: 0 0 20px;
+  font-size: clamp(34px, 3.5vw, 52px);
+  font-weight: 700;
+  line-height: 106%;
+}
+
+.reference-page--about-us .nr-leadership-accent {
+  color: var(--color-accent);
+}
+
+.reference-page--about-us .nr-leadership-copy {
+  color: var(--color-leadership-copy-text);
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 155%;
+}
+
+.reference-page--about-us .nr-work-intro {
+  text-align: center;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.reference-page--about-us .nr-work-panel {
+  background-color: var(--color-surface-lavender);
+  border-radius: 24px;
+  padding: 52px 3%;
+}
+
+.reference-page--about-us .nr-work-grid {
+  grid-column-gap: 14px;
+  grid-row-gap: 14px;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  margin-top: 32px;
+  margin-bottom: 0;
+  display: grid;
+}
+
+.reference-page--about-us .nr-work-card {
+  text-align: center;
+  background-color: var(--color-white);
+  border-radius: 16px;
+  min-width: 0;
+  padding: 24px 14px;
+}
+
+.reference-page--about-us .nr-work-icon {
+  margin-bottom: 14px;
+  line-height: 0;
+  display: block;
+}
+
+.reference-page--about-us .nr-expertise-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  line-height: 0;
+  display: block;
+}
+
+.reference-page--about-us .paragraph-45 {
+  text-align: center;
+  width: 100%;
+  max-width: 800px;
+  margin-top: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media screen and (max-width: 991px) {
+
+  .reference-page--about-us .kas-ab2-values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reference-page--about-us .abx-section {
+    padding-bottom: 40px;
+  }
+
+  .reference-page--about-us .abx-skill {
+    flex-basis: 45%;
+    padding: 16px;
+    font-size: 17px;
+  }
+
+  .reference-page--about-us .nr-leadership-panel {
+    grid-column-gap: 26px;
+    grid-row-gap: 26px;
+    flex-direction: column;
+    padding: 26px;
+  }
+
+  .reference-page--about-us .nr-leadership-profile {
+    width: 100%;
+    padding: 24px 10px;
+  }
+
+  .reference-page--about-us .nr-leadership-story {
+    width: 100%;
+  }
+
+  .reference-page--about-us .nr-work-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media screen and (max-width: 767px) {
+
+  .reference-page--about-us .kas-ab2-hero {
+    min-height: 420px;
+  }
+
+  .reference-page--about-us .kas-ab2-hero-copy {
+    padding-top: 111px;
+  }
+
+  .reference-page--about-us .kas-ab2-split {
+    grid-column-gap: 22px;
+    grid-row-gap: 22px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reference-page--about-us .kas-ab2-photo {
+    transform: none;
+  }
+
+  .reference-page--about-us .kas-ab2-values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reference-page--about-us .kas-ab2-values-head, .reference-page--about-us .kas-ab2-stack-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 9px;
+  }
+
+  .reference-page--about-us .kas-ab2-title {
+    font-size: 7.5vw;
+  }
+
+  .reference-page--about-us .kas-ab2-values-title {
+    max-width: none;
+  }
+
+  .reference-page--about-us .kas-ab2-stack-chip {
+    min-width: 106px;
+    height: 49px;
+  }
+
+  .reference-page--about-us .kas-ab2-stack-logo {
+    max-width: 86px;
+    max-height: 25px;
+  }
+
+  .reference-page--about-us .abx-skill {
+    flex-basis: 100%;
+  }
+
+  .reference-page--about-us .abx-actions {
+    width: 100%;
+  }
+
+  .reference-page--about-us .nr-work-panel {
+    padding: 32px 16px;
+  }
+
+  .reference-page--about-us .nr-work-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media screen and (max-width: 479px) {
+
+  .reference-page--about-us .kas-ab2-hero {
+    min-height: 390px;
+  }
+
+  .reference-page--about-us .kas-ab2-hero-copy {
+    row-gap: 13px;
+    padding-top: 104px;
+    padding-bottom: 72px;
+  }
+
+  .reference-page--about-us .kas-ab2-motion-control {
+    width: 37px;
+    height: 37px;
+    bottom: 14px;
+    font-weight: 400;
+  }
+
+  .reference-page--about-us .kas-ab2-values-grid {
+    grid-column-gap: 9px;
+    grid-row-gap: 9px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reference-page--about-us .kas-ab2-tile {
+    row-gap: 8px;
+    min-height: 0;
+    padding: 14px;
+  }
+
+  .reference-page--about-us .kas-ab2-contact {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .reference-page--about-us .kas-ab2-work-preview {
+    min-height: 242px;
+  }
+
+  .reference-page--about-us .kas-ab2-title {
+    font-size: 8vw;
+  }
+
+  .reference-page--about-us .kas-ab2-heading {
+    font-size: 45px;
+  }
+
+  .reference-page--about-us .kas-ab2-tile-art {
+    width: 60px;
+    height: 60px;
+  }
+
+  .reference-page--about-us .kas-ab2-tile-heading {
+    font-size: 17px;
+  }
+
+  .reference-page--about-us .kas-ab2-tile-line {
+    font-size: 14px;
+  }
+
+  .reference-page--about-us .nr-leadership-panel {
+    padding: 18px;
+  }
+
+  .reference-page--about-us .nr-leadership-title {
+    font-size: 30px;
+  }
+
+  .reference-page--about-us .nr-leadership-copy {
+    font-size: 15px;
+  }
+
+  .reference-page--about-us .nr-work-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@keyframes kas-header-training-pulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--color-header-pulse), 0 0 0 0 var(--color-header-pulse);
+  }
+  40% {
+    box-shadow: 0 0 0 10px var(--color-header-pulse-transparent), 0 0 0 0 var(--color-header-pulse);
+  }
+  80% {
+    box-shadow: 0 0 0 10px var(--color-header-pulse-transparent), 0 0 0 10px var(--color-header-pulse-transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 0 var(--color-header-pulse-transparent), 0 0 0 10px var(--color-header-pulse-transparent);
+  }
+}
+
+
+.reference-page--about-us .kas-ab2 [hidden] { display: none !important; }
+.reference-page--about-us .kas-ab2 .kas-ab2-about-video { opacity: 0; }
+.reference-page--about-us .kas-ab2 .kas-ab2-about-video.is-playing { opacity: 1; }
+.reference-page--about-us .kas-ab2 .kas-ab2-is-moving .kas-ab2-stack-track { animation: kas-ab2-stack-scroll 38s linear infinite; }
+.reference-page--about-us .kas-ab2 .kas-ab2-is-moving .kas-ab2-stack-row-reverse .kas-ab2-stack-track { animation-direction: reverse; animation-duration: 42s; }
+.reference-page--about-us .kas-ab2 .kas-ab2-is-paused .kas-ab2-stack-track { animation-play-state: paused; }
+.reference-page--about-us .kas-ab2 .kas-ab2-is-moving .kas-ab2-stack-track { width:max-content; flex-wrap:nowrap; }
+.reference-page--about-us .kas-ab2 .kas-ab2-is-moving .kas-ab2-stack-group { flex:none; }
+@keyframes kas-ab2-stack-scroll { to { transform: translateX(var(--nr-stack-shift, -50%)); } }
+@media (hover: hover) {
+  .reference-page--about-us .kas-ab2 .kas-ab2-is-moving .kas-ab2-stack-row:hover .kas-ab2-stack-track { animation-play-state: paused; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reference-page--about-us .kas-ab2 .kas-ab2-stack-track { width: auto; animation: none; }
+  .reference-page--about-us .kas-ab2 .kas-ab2-stack-group { flex-wrap: wrap; padding-right: 0; }
+  .reference-page--about-us .kas-ab2 .kas-ab2-stack-copy,
+  .reference-page--about-us .kas-ab2 .kas-ab2-stack-control { display: none; font-weight: 400; }
+  .reference-page--about-us .kas-ab2 .kas-ab2-stack-row { mask-image: none; }
+}
+
+.reference-page--about-us .kas-ab2-work-preview { min-width: 0; width: 100%; max-width: 100%; }
+
+.reference-page--about-us { overflow-x: clip; }

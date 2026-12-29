@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" aria-hidden="true"><style>.nr-adv-artwork{animation:nr-adv-float 4.5s ease-in-out infinite alternate;animation-delay:-2s}
+@keyframes nr-adv-float{to{translate:0 -8px}}
+.nr-adv-needle{transform-origin:120px 127px;animation:nr-adv-rev 4s ease-in-out infinite alternate}
+@keyframes nr-adv-rev{0%,15%{transform:rotate(-32deg)}75%,100%{transform:rotate(15deg)}}
+.nr-adv-pointer{animation:nr-adv-pointer 3s ease-in-out infinite alternate}
+@keyframes nr-adv-pointer{to{translate:-12px -9px}}
+.nr-adv-dot{animation:nr-adv-bounce 1.7s ease-in-out infinite}
+@keyframes nr-adv-bounce{0%,60%,100%{translate:0 0}30%{translate:0 -8px}}@media(prefers-reduced-motion:reduce){*{animation:none}}</style><defs><linearGradient id="nr-adv-violet" x2="0" y2="1"><stop stop-color="#beabff"/><stop offset=".45" stop-color="#8e5cff"/><stop offset="1" stop-color="#5012ba"/></linearGradient></defs>
+<g class="nr-adv-artwork" style="filter:drop-shadow(0 11px 7px #59249b38)"><g transform="rotate(-7 120 110)">
+<path d="M23 142a97 97 0 0 1 194 0q0 22-22 22H45Q23 164 23 142" fill="#491390"/>
+<path d="M23 132a97 97 0 0 1 194 0q0 22-22 22H45Q23 154 23 132" fill="url(#nr-adv-violet)" stroke="#bba0ff" stroke-width="2"/>
+<path d="M43 131A77 77 0 0 1 197 131" fill="none" stroke="#fff" stroke-width="14" stroke-dasharray="3 10.24"/>
+<g class="nr-adv-needle"><path d="M110 116L180 76 130 138Z" fill="#21103d"/><circle cx="120" cy="127" r="16" fill="#21103d"/><circle cx="120" cy="127" r="8" fill="white"/></g></g></g></svg>

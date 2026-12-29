@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" aria-hidden="true"><g class="nr-adv-artwork"><style>.nr-adv-artwork{animation:nr-adv-float 4.5s ease-in-out infinite alternate;animation-delay:-1s}
+@keyframes nr-adv-float{to{translate:0 -8px}}
+.nr-adv-needle{transform-origin:120px 127px;animation:nr-adv-rev 4s ease-in-out infinite alternate}
+@keyframes nr-adv-rev{0%,15%{transform:rotate(-32deg)}75%,100%{transform:rotate(15deg)}}
+.nr-adv-pointer{animation:nr-adv-pointer 3s ease-in-out infinite alternate}
+@keyframes nr-adv-pointer{to{translate:-12px -9px}}
+.nr-adv-dot{animation:nr-adv-bounce 1.7s ease-in-out infinite}
+@keyframes nr-adv-bounce{0%,60%,100%{translate:0 0}30%{translate:0 -8px}}@media(prefers-reduced-motion:reduce){*{animation:none}}</style><defs><linearGradient id="nr-adv-pink" x2=".3" y2="1"><stop stop-color="#ffaacc"/><stop offset=".5" stop-color="#ff588d"/><stop offset="1" stop-color="#ca175a"/></linearGradient></defs><g transform="rotate(10 120 100)" style="filter:drop-shadow(0 10px 7px #ae164631)"><rect x="24" y="36" width="192" height="146" rx="25" fill="#a4134a"/><rect x="24" y="27" width="192" height="147" rx="25" fill="url(#nr-adv-pink)"/><rect x="35" y="61" width="170" height="101" rx="16" fill="#261832"/><g fill="white"><circle cx="48" cy="45" r="5"/><circle cx="64" cy="45" r="5"/><circle cx="80" cy="45" r="5"/></g><path d="M88 91L64 112 88 133M152 91L176 112 152 133" stroke="white" fill="none" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/><path d="M129 84L111 139" stroke="#ff74a7" stroke-width="12" stroke-linecap="round"/></g></g></svg>

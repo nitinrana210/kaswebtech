@@ -1,0 +1,492 @@
+@keyframes spin {
+  0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.reference-page--our-staff .nr-staff-badge-clip {
+  background-color: var(--color-accent);
+  background-image: linear-gradient(90deg, var(--color-accent), var(--color-staff-badge-clip-surface), var(--color-accent));
+  border-radius: 5px 5px 10px 10px;
+  width: 37px;
+  height: 43px;
+  margin-left: -18.5px;
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  box-shadow: 0 4px 7px var(--color-staff-badge-clip-shadow);
+}
+
+.reference-page--our-staff .nr-staff-heading-highlight {
+  color: var(--color-accent);
+  display: inline-block;
+  position: relative;
+}
+
+.reference-page--our-staff .nr-staff-clip-bar {
+  background-color: var(--color-footer-text-outline);
+  background-image: linear-gradient(var(--color-staff-clip-bar-surface), var(--color-white), var(--color-staff-clip-bar-surface-2));
+  border-radius: 9px;
+  width: 29px;
+  height: 8px;
+  position: absolute;
+  bottom: 3px;
+  left: 4px;
+}
+
+.reference-page--our-staff .nr-staff-photo-frame {
+  background-color: var(--color-white);
+  border: 6px solid var(--color-white);
+  border-radius: 50%;
+  width: 126px;
+  height: 126px;
+  margin: -78px auto 13px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 3px 15px var(--color-staff-photo-frame-shadow);
+}
+
+.reference-page--our-staff .nr-staff-portrait {
+  box-sizing: border-box;
+  float: none;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: 50% 0%;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.reference-page--our-staff .nr-staff-code-illustration {
+  width: 11%;
+  height: auto;
+  position: absolute;
+  top: 22%;
+  left: 4%;
+  transform: rotate(-13deg);
+}
+
+.reference-page--our-staff .nr-staff-member-name {
+  color: var(--color-ink-heading);
+  letter-spacing: -.045em;
+  margin: 0 0 7px;
+  font-size: 26px;
+  font-weight: var(--font-weight-card-heading);
+  line-height: 116%;
+}
+
+.reference-page--our-staff .nr-staff-shopping-bag {
+  width: 11%;
+  height: auto;
+  position: absolute;
+  top: 24%;
+  right: 4%;
+  transform: rotate(12deg);
+}
+
+.reference-page--our-staff .nr-staff-member-role {
+  color: var(--color-staff-member-role-text);
+  margin: 0 0 20px;
+  font-size: 14px;
+}
+
+.reference-page--our-staff .nr-staff-team-grid {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 36px;
+  padding-bottom: 65px;
+  display: flex;
+}
+
+.reference-page--our-staff .nr-staff-profile-link {
+  border-top: 1px dashed var(--color-staff-profile-link-border);
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 14px;
+  padding: 13px 0 7px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+}
+
+.reference-page--our-staff .nr-staff-profile-card {
+  color: var(--color-ink-heading);
+  text-align: center;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-staff-profile-card-border);
+  border-radius: 24px;
+  width: 23.5%;
+  padding: 7px;
+  text-decoration: none;
+  transition: transform .25s;
+  display: block;
+  position: relative;
+  box-shadow: 0 12px 32px var(--color-staff-profile-card-shadow);
+}
+
+.reference-page--our-staff .nr-staff-profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 34px var(--color-staff-profile-card-shadow-2);
+}
+
+.reference-page--our-staff .nr-staff-link-arrow {
+  color: var(--color-staff-link-arrow-text);
+  background-color: var(--color-staff-link-arrow-surface);
+  border-radius: 50%;
+  width: 35px;
+  font-size: 19px;
+  line-height: 35px;
+  display: block;
+}
+
+.reference-page--our-staff .nr-staff-link-arrow:hover {
+  color: var(--color-white);
+  background-color: var(--color-accent);
+}
+
+.reference-page--our-staff .nr-staff-cover-lavender {
+  background-color: var(--color-staff-cover-lavender-surface);
+  border-radius: 17px;
+  height: 125px;
+  position: relative;
+  overflow: hidden;
+}
+
+.reference-page--our-staff .nr-staff-contact-panel {
+  color: var(--color-white);
+  background-color: var(--color-cta-surface);
+  background-image: radial-gradient(at 98% 120%, var(--color-staff-contact-panel-surface), var(--color-cta-surface) 60%);
+  border-radius: 25px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px 28px;
+  padding: 46px 5%;
+  display: flex;
+}
+
+.reference-page--our-staff .nr-staff-cover-peach {
+  background-color: var(--color-staff-cover-peach-surface);
+  border-radius: 17px;
+  height: 125px;
+  position: relative;
+  overflow: hidden;
+}
+
+.reference-page--our-staff .nr-staff-contact-heading {
+  color: var(--color-white);
+  letter-spacing: -.055em;
+  margin: 0 0 12px;
+  font-size: 42px;
+  line-height: 107%;
+}
+
+.reference-page--our-staff .nr-staff-cover-mint {
+  background-color: var(--color-staff-cover-mint-surface);
+  border-radius: 17px;
+  height: 125px;
+  position: relative;
+  overflow: hidden;
+}
+
+.reference-page--our-staff .nr-staff-contact-description {
+  color: var(--color-staff-contact-description-text);
+  margin: 0;
+  font-size: 16px;
+  line-height: 150%;
+}
+
+.reference-page--our-staff .nr-staff-cover-blue {
+  background-color: var(--color-staff-cover-blue-surface);
+  border-radius: 17px;
+  height: 125px;
+  position: relative;
+  overflow: hidden;
+}
+
+.reference-page--our-staff .nr-staff-contact-highlight {
+  color: var(--color-staff-contact-highlight-text);
+}
+
+.reference-page--our-staff .nr-staff-cover-pink {
+  background-color: var(--color-staff-cover-pink-surface);
+  border-radius: 17px;
+  height: 125px;
+  position: relative;
+  overflow: hidden;
+}
+
+.reference-page--our-staff .nr-staff-contact-button {
+  color: var(--color-white);
+  background-color: var(--color-accent);
+  border-radius: 999px;
+  flex-shrink: 0;
+  column-gap: 14px;
+  padding: 13px 22px;
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+  display: flex;
+}
+
+.reference-page--our-staff .nr-staff-contact-button:hover {
+  background-color: var(--color-staff-contact-button-surface);
+}
+
+.reference-page--our-staff .nr-staff-page {
+  color: var(--color-ink-heading);
+  background-color: var(--color-surface-warm);
+  background-image: radial-gradient(circle at 50% 30%, var(--color-staff-page-surface), var(--color-surface-warm) 62%);
+  padding: 130px 0 64px;
+  font-family: Helvetica, Arial, sans-serif;
+  overflow: hidden;
+}
+
+.reference-page--our-staff .nr-staff-cover-yellow {
+  background-color: var(--color-staff-cover-yellow-surface);
+  border-radius: 17px;
+  height: 125px;
+  position: relative;
+  overflow: hidden;
+}
+
+.reference-page--our-staff .nr-staff-container {
+  width: 90%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.reference-page--our-staff .nr-staff-cover-left-ring {
+  border: 1px solid var(--color-white);
+  border-radius: 50%;
+  width: 75%;
+  height: 165%;
+  position: absolute;
+  bottom: -84%;
+  left: -21%;
+  box-shadow: 0 0 0 12px var(--color-staff-cover-left-ring-shadow);
+}
+
+.reference-page--our-staff .nr-staff-intro {
+  text-align: center;
+  background-color: var(--color-staff-intro-surface);
+  background-image: linear-gradient(115deg, var(--color-staff-intro-surface-2) 0%, var(--color-staff-intro-surface-3) 43%, var(--color-staff-intro-surface-4) 100%);
+  border-radius: 28px;
+  margin-bottom: 48px;
+  padding: 44px 0 46px;
+  position: relative;
+}
+
+.reference-page--our-staff .nr-staff-cover-right-ring {
+  border: 1px solid var(--color-white);
+  border-radius: 50%;
+  width: 75%;
+  height: 165%;
+  position: absolute;
+  bottom: 12%;
+  left: 68%;
+  box-shadow: 0 0 0 12px var(--color-staff-cover-left-ring-shadow);
+}
+
+.reference-page--our-staff .nr-staff-eyebrow {
+  color: var(--color-staff-eyebrow-text);
+  letter-spacing: 2px;
+  background-color: var(--color-white);
+  border-radius: 24px;
+  padding: 6px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 16px;
+  display: inline-block;
+}
+
+.reference-page--our-staff .nr-staff-project-heading {
+  color: var(--color-ink-heading);
+  letter-spacing: -.055em;
+  max-width: 74%;
+  margin: 16px auto 18px;
+  font-size: clamp(36px, 5.1vw, 68px);
+  font-weight: 700;
+  line-height: 105%;
+}
+
+.reference-page--our-staff .nr-staff-overview {
+  width: 84%;
+  max-width: 725px;
+  margin: 0 auto;
+}
+
+.reference-page--our-staff .nr-staff-tagline {
+  color: var(--color-ink-heading);
+  letter-spacing: -.03em;
+  margin: 0 0 10px;
+  font-size: clamp(18px, 1.6vw, 22px);
+  font-weight: 600;
+  line-height: 125%;
+}
+
+.reference-page--our-staff .nr-staff-overview-copy {
+  color: var(--color-staff-overview-copy-text);
+  margin: 0;
+  font-size: 16px;
+  line-height: 155%;
+}
+
+.reference-page--our-staff .nr-staff-team-intro {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 36px;
+}
+
+.reference-page--our-staff .nr-staff-team-title {
+  color: var(--color-ink-heading);
+  letter-spacing: -.055em;
+  margin: 0 0 14px;
+  font-size: clamp(34px, 3.5vw, 54px);
+  font-weight: 700;
+  line-height: 108%;
+}
+
+.reference-page--our-staff .nr-staff-project-copy {
+  grid-column-gap: 7px;
+  grid-row-gap: 7px;
+  flex-direction: column;
+  max-width: 740px;
+  display: flex;
+}
+
+.reference-page--our-staff .nr-staff-project-actions {
+  grid-column-gap: 12px;
+  grid-row-gap: 12px;
+  flex-direction: column;
+  flex-shrink: 0;
+  display: flex;
+}
+
+.reference-page--our-staff .nr-staff-team-contact {
+  color: var(--color-white);
+  border: 1px solid var(--color-white);
+  border-radius: 999px;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+  display: flex;
+}
+
+.reference-page--our-staff .nr-staff-team-contact:hover {
+  color: var(--color-ink-heading);
+  background-color: var(--color-white);
+}
+
+@media screen and (max-width: 991px) {
+
+  .reference-page--our-staff .nr-staff-code-illustration {
+    width: 11%;
+    top: 10%;
+    left: -3%;
+  }
+
+  .reference-page--our-staff .nr-staff-shopping-bag {
+    width: 11%;
+    top: 10%;
+    right: -3%;
+  }
+
+  .reference-page--our-staff .nr-staff-profile-card {
+    width: 48.5%;
+  }
+
+  .reference-page--our-staff .nr-staff-contact-panel {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media screen and (max-width: 767px) {
+
+  .reference-page--our-staff .nr-staff-code-illustration {
+    width: 42px;
+    top: 16px;
+    left: 0;
+  }
+
+  .reference-page--our-staff .nr-staff-member-name {
+    font-size: 25px;
+  }
+
+  .reference-page--our-staff .nr-staff-shopping-bag {
+    width: 42px;
+    top: 16px;
+    right: 0;
+  }
+
+  .reference-page--our-staff .nr-staff-team-grid {
+    row-gap: 30px;
+    max-width: 395px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 40px;
+  }
+
+  .reference-page--our-staff .nr-staff-profile-card {
+    width: 48.5%;
+  }
+
+  .reference-page--our-staff .nr-staff-contact-panel {
+    padding: 30px 24px;
+  }
+
+  .reference-page--our-staff .nr-staff-contact-heading {
+    font-size: 32px;
+  }
+
+  .reference-page--our-staff .nr-staff-page {
+    padding-top: 92px;
+    padding-bottom: 38px;
+  }
+
+  .reference-page--our-staff .nr-staff-intro {
+    margin-bottom: 32px;
+    padding-top: 30px;
+    padding-bottom: 32px;
+  }
+
+  .reference-page--our-staff .nr-staff-project-heading {
+    max-width: 91%;
+    font-size: clamp(29px, 6.3vw, 40px);
+  }
+
+  .reference-page--our-staff .nr-staff-overview {
+    width: 89%;
+  }
+}
+
+@media screen and (max-width: 479px) {
+
+  .reference-page--our-staff .nr-staff-profile-card {
+    width: 100%;
+  }
+}
+
+
+@keyframes kas-header-training-pulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--color-header-pulse), 0 0 0 0 var(--color-header-pulse);
+  }
+  40% {
+    box-shadow: 0 0 0 10px var(--color-header-pulse-transparent), 0 0 0 0 var(--color-header-pulse);
+  }
+  80% {
+    box-shadow: 0 0 0 10px var(--color-header-pulse-transparent), 0 0 0 10px var(--color-header-pulse-transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 0 var(--color-header-pulse-transparent), 0 0 0 10px var(--color-header-pulse-transparent);
+  }
+}
+.reference-page--our-staff .nr-staff-link-arrow svg.nr-direction-icon{vertical-align:middle}

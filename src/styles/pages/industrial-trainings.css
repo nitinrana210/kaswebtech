@@ -1,0 +1,1445 @@
+@keyframes spin {
+  0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.reference-page--industrial-trainings .button {
+  padding: var(--ai-gen-82921b10-4b39-48f0-b346-808cf4903d29-1755677900431_sizes---button--button-padding-vertical) var(--ai-gen-82921b10-4b39-48f0-b346-808cf4903d29-1755677900431_sizes---button--button-padding-horizontal);
+  grid-column-gap: .5em;
+  grid-row-gap: .5em;
+  border: 0px solid var(--color-apps-hero-surface-3);
+  border-radius: var(--ai-gen-82921b10-4b39-48f0-b346-808cf4903d29-1755677900431_sizes---button--button-radius);
+  background-color: var(--color-brand);
+  box-shadow: none;
+  font-family: var(--ai-gen-82921b10-4b39-48f0-b346-808cf4903d29-1755677900431_typography---button--button-font);
+  color: var(--color-white);
+  font-size: var(--ai-gen-82921b10-4b39-48f0-b346-808cf4903d29-1755677900431_typography---base-typography--base-font-size);
+  text-align: center;
+  cursor: pointer;
+  background-image: none;
+  justify-content: center;
+  align-items: center;
+  font-weight: 400;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: border-color .2s, color .2s, background-color .2s cubic-bezier(.165, .84, .44, 1), box-shadow .2s;
+  display: inline-flex;
+}
+
+.reference-page--industrial-trainings .button:hover {
+  border-color: var(--color-apps-hero-surface-3);
+  background-color: var(--color-brand-light);
+  box-shadow: none;
+  color: var(--color-white);
+}
+
+.reference-page--industrial-trainings .button:active {
+  background-color: var(--color-brand);
+  box-shadow: none;
+}
+
+.reference-page--industrial-trainings .button:focus {
+  outline-color: var(--color-brand);
+  outline-offset: 2px;
+  outline-width: 2px;
+  outline-style: solid;
+}
+
+.reference-page--industrial-trainings .button.is-secondary {
+  border-color: var(--color-apps-hero-surface-3);
+  box-shadow: 0 0 0 1px var(--color-graphite) inset;
+  color: var(--color-graphite);
+  background-color: var(--color-transparent);
+  background-image: none;
+}
+
+.reference-page--industrial-trainings .button.is-secondary:hover {
+  border-color: var(--color-apps-hero-surface-3);
+  box-shadow: 0 0 0 2px var(--color-graphite) inset;
+  background-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-secondary:active {
+  box-shadow: 0 0 0 1px var(--color-graphite) inset;
+  background-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-accent-primary {
+  box-shadow: 0 0 0 1px var(--color-white) inset;
+  color: var(--color-white);
+  background-color: var(--color-transparent);
+  background-image: none;
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-accent-primary:hover {
+  box-shadow: 0 0 0 2px var(--color-white) inset;
+  color: var(--color-brand-a60);
+  background-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-accent-primary:active {
+  box-shadow: 0 0 0 1px var(--color-white) inset;
+  background-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-accent-secondary {
+  box-shadow: 0 0 0 1px var(--color-graphite) inset;
+  color: var(--color-graphite);
+  background-color: var(--color-transparent);
+  background-image: none;
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-accent-secondary:hover {
+  box-shadow: 0 0 0 2px var(--color-graphite) inset;
+  color: var(--color-brand-a60);
+  background-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-accent-secondary:active {
+  box-shadow: 0 0 0 1px var(--color-graphite) inset;
+  background-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-accent-tertiary {
+  box-shadow: 0 0 0 1px var(--color-graphite) inset;
+  color: var(--color-graphite);
+  background-color: var(--color-transparent);
+  background-image: none;
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-accent-tertiary:hover {
+  box-shadow: 0 0 0 2px var(--color-graphite) inset;
+  background-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-accent-tertiary:active {
+  box-shadow: 0 0 0 1px var(--color-graphite) inset;
+  background-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-inverse {
+  box-shadow: 0 0 0 1px var(--color-white) inset;
+  color: var(--color-white);
+  background-color: var(--color-transparent);
+  background-image: none;
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-inverse:hover {
+  box-shadow: 0 0 0 2px var(--color-white) inset;
+  background-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-secondary.on-inverse:active {
+  box-shadow: 0 0 0 1px var(--color-white) inset;
+  background-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-small {
+  font-size: var(--ai-gen-82921b10-4b39-48f0-b346-808cf4903d29-1755677900431_sizes---spacing--0-75x);
+}
+
+.reference-page--industrial-trainings .button.is-inverse {
+  background-color: var(--color-brand);
+  color: var(--color-white);
+  border-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.is-inverse:hover {
+  background-color: var(--color-brand-light);
+  border-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.on-accent-primary {
+  background-color: var(--color-white);
+  box-shadow: none;
+  color: var(--color-graphite);
+  background-image: none;
+}
+
+.reference-page--industrial-trainings .button.on-accent-primary:hover {
+  background-color: var(--color-white-a70);
+  box-shadow: none;
+  border-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.on-accent-primary:active {
+  background-color: var(--color-white);
+  box-shadow: none;
+}
+
+.reference-page--industrial-trainings .button.on-inverse {
+  background-color: var(--color-brand);
+  box-shadow: none;
+  color: var(--color-white);
+  background-image: none;
+  border-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.on-inverse:hover {
+  background-color: var(--color-brand-light);
+  box-shadow: none;
+  border-color: var(--color-transparent);
+}
+
+.reference-page--industrial-trainings .button.on-inverse:active {
+  background-color: var(--color-brand);
+  box-shadow: none;
+}
+
+.reference-page--industrial-trainings .button.on-accent-secondary {
+  background-color: var(--color-graphite);
+  box-shadow: none;
+  color: var(--color-white);
+  background-image: none;
+}
+
+.reference-page--industrial-trainings .button.on-accent-secondary:hover {
+  background-color: var(--color-graphite-a70);
+  box-shadow: none;
+  color: var(--color-graphite);
+}
+
+.reference-page--industrial-trainings .button.on-accent-secondary:active {
+  background-color: var(--color-graphite);
+  box-shadow: none;
+}
+
+.reference-page--industrial-trainings .button.on-accent-tertiary {
+  background-color: var(--color-graphite);
+  box-shadow: none;
+  color: var(--color-white);
+  background-image: none;
+}
+
+.reference-page--industrial-trainings .button.on-accent-tertiary:hover {
+  background-color: var(--color-graphite-a70);
+  box-shadow: none;
+}
+
+.reference-page--industrial-trainings .button.on-accent-tertiary:active {
+  background-color: var(--color-graphite);
+  box-shadow: none;
+}
+
+.reference-page--industrial-trainings .input {
+  margin-bottom: var(--ai-gen-82921b10-4b39-48f0-b346-808cf4903d29-1755677900431_sizes---spacing--1-25x);
+  position: relative;
+}
+
+.reference-page--industrial-trainings .paragraph {
+  margin-bottom: var(--ai-gen-82921b10-4b39-48f0-b346-808cf4903d29-1755677900431_typography---base-typography--base-margin-bottom);
+  font-size: var(--ai-gen-82921b10-4b39-48f0-b346-808cf4903d29-1755677900431_typography---text--text-size);
+}
+
+.reference-page--industrial-trainings .heading-33.h2.exclusive-rewardsh2 {
+  color: var(--color-black);
+  -webkit-text-stroke-color: var(--color-white);
+  margin-bottom: 0;
+  font-size: 25px;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.exclusive-rewardsh2.sadad {
+  text-align: left;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.benefits-trainingdivh2 {
+  margin-bottom: 0;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.benefits-trainingdivh2.durationh2 {
+  text-align: center;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.benefits-trainingdivh2.sdfsdfsdf {
+  text-align: left;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.who_areu {
+  text-align: left;
+  text-transform: none;
+  border-left: 5px solid var(--color-black);
+  padding-left: 20px;
+  font-weight: 800;
+  position: static;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.who_areu.backedn_heading_new {
+  margin-bottom: 20px;
+  font-size: 38px;
+  line-height: 50px;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.who_areu.backedn_heading_new.djskadasd {
+  font-size: 50px;
+  line-height: 1.2em;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.who_areu.backedn_heading_new2 {
+  text-transform: none;
+  border: 0 solid var(--color-black);
+  padding-left: 0;
+  font-size: 30px;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.who_areu.backedn_heading_new2.leadership-h3 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.who_areu.thriving_egins2h2 {
+  border: 0 solid var(--color-black);
+  padding-left: 0;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.who_areu.adfsd {
+  text-align: left;
+  text-transform: none;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.jasdfa {
+  text-align: center;
+  font-size: 50px;
+  line-height: 1.2em;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.jasdfa.right-side-head-desing, .reference-page--industrial-trainings .heading-33.h2.home_pg_taab {
+  text-align: left;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.sdfsa {
+  text-align: left;
+  font-size: 50px;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.trafsdf {
+  text-align: left;
+  font-size: 52px;
+  line-height: 1.2em;
+}
+
+.reference-page--industrial-trainings .heading-33.h2.fdsdf {
+  text-align: left;
+}
+
+.reference-page--industrial-trainings .h2 {
+  color: var(--color-black);
+  text-align: center;
+  width: 100%;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-family: Manrope, sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 1.2em;
+}
+
+.reference-page--industrial-trainings .h2.cust-h2 {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 20px;
+  line-height: 25px;
+  text-decoration: none;
+}
+
+.reference-page--industrial-trainings .h2.backend_form1h1 {
+  text-align: center;
+}
+
+.reference-page--industrial-trainings .h2.backend_form1h1.inner-sideform {
+  font-size: 35px;
+}
+
+.reference-page--industrial-trainings .input-label {
+  z-index: 2;
+  color: var(--color-black);
+  background-color: var(--color-white);
+  border-radius: 3px;
+  margin-bottom: 0;
+  padding-left: 6px;
+  padding-right: 7px;
+  font-family: Manrope, sans-serif;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 15px;
+  display: inline-block;
+  position: relative;
+  bottom: -7px;
+  left: 6px;
+}
+
+.reference-page--industrial-trainings .spacer-xs {
+  width: 100%;
+  height: 10px;
+}
+
+.reference-page--industrial-trainings .form-inner {
+  grid-column-gap: 20px;
+  grid-row-gap: 20px;
+  flex-direction: column;
+  width: 100%;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .form-inner.contact-form {
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+}
+
+.reference-page--industrial-trainings .flex-row-outer {
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .flex-row-outer.cust-f {
+  grid-column-gap: 15px;
+  grid-row-gap: 15px;
+}
+
+.reference-page--industrial-trainings .flex-row-outer.backend_form {
+  grid-column-gap: 20px;
+  grid-row-gap: 20px;
+  flex-flow: wrap;
+}
+
+.reference-page--industrial-trainings .border-wrap {
+  text-align: left;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-wrap-border);
+  border-radius: 15px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  min-width: 400px;
+  max-width: none;
+  margin-bottom: 0;
+  padding: 30px;
+  display: flex;
+  box-shadow: 0 20px 30px -10px var(--color-button-shadow);
+}
+
+.reference-page--industrial-trainings .paragraph {
+  opacity: .9;
+  color: var(--color-paragraph-text);
+  text-align: center;
+  padding-bottom: 10px;
+  font-family: Manrope, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 25px;
+}
+
+.reference-page--industrial-trainings .paragraph.contact-pra {
+  grid-column-gap: 20px;
+  grid-row-gap: 20px;
+  text-align: center;
+  flex-flow: column;
+  padding-bottom: 0;
+  line-height: 30px;
+  display: block;
+}
+
+.reference-page--industrial-trainings .paragraph.contact-pra.number-cust {
+  text-align: left;
+}
+
+.reference-page--industrial-trainings .button {
+  color: var(--color-white);
+  background-color: var(--color-button-surface);
+  border-radius: 999px;
+  height: 50px;
+  padding: 15px 35px;
+  font-size: 15px;
+  font-weight: 500;
+  box-shadow: 0 10px 20px -3px var(--color-button-shadow);
+}
+
+.reference-page--industrial-trainings .button:hover {
+  box-shadow: none;
+  background-color: var(--color-black);
+}
+
+.reference-page--industrial-trainings .button.in-form {
+  color: var(--color-white);
+  background-color: var(--color-in-form-surface);
+  border-radius: 999px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  padding: 16px 40px;
+  font-family: Manrope, sans-serif;
+  font-size: 18px;
+  line-height: 1.2em;
+  display: flex;
+  font-weight: 400;
+}
+
+.reference-page--industrial-trainings .button.in-form:hover {
+  background-color: var(--color-brand-dark);
+}
+
+.reference-page--industrial-trainings .button.in-form.form_btnt {
+  margin-top: 10px;
+}
+
+.reference-page--industrial-trainings .success-message-2 {
+  color: var(--color-white);
+  background-color: var(--color-success-message-2-surface);
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.reference-page--industrial-trainings .input-wrapper {
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: 0;
+  display: flex;
+  position: relative;
+}
+
+.reference-page--industrial-trainings .input-wrapper._15p-right {
+  margin-right: 15px;
+}
+
+.reference-page--industrial-trainings .input-wrapper._15p-right.backend_form1 {
+  margin-right: 0;
+}
+
+.reference-page--industrial-trainings .input {
+  color: var(--color-black);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-input-border);
+  border-radius: 6px;
+  height: 48px;
+  margin-bottom: 0;
+  padding-top: 10px;
+  padding-left: 18px;
+  font-family: Manrope, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 50px;
+  transition: border-color .2s, box-shadow .2s;
+  box-shadow: 0 3px 6px -2px var(--color-button-shadow);
+}
+
+.reference-page--industrial-trainings .input:hover {
+  box-shadow: none;
+  border-color: var(--color-brand-dark);
+}
+
+.reference-page--industrial-trainings .input:focus {
+  border: 1px solid var(--color-button-surface);
+}
+
+.reference-page--industrial-trainings .input::placeholder {
+  color: var(--color-input-text);
+}
+
+.reference-page--industrial-trainings .kas-training-image {
+  border-radius: 17px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.reference-page--industrial-trainings .nr-learn-hero {
+  color: var(--color-learn-hero-text);
+  background-image: linear-gradient(135deg, var(--color-learn-hero-surface), var(--color-surface-newsletter) 65%, var(--color-white));
+  padding: 138px 5% 62px;
+  font-family: Helvetica;
+}
+
+.reference-page--industrial-trainings .nr-learn-shell {
+  grid-column-gap: 34px;
+  grid-row-gap: 34px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-copy {
+  flex: 510px;
+  min-width: 0;
+}
+
+.reference-page--industrial-trainings .nr-learn-visual {
+  background-color: var(--color-learn-visual-surface);
+  border-radius: 30px;
+  flex: 380px;
+  min-width: 0;
+  padding: 14px 14px 30px;
+  position: relative;
+  transform: rotate(2deg);
+}
+
+.reference-page--industrial-trainings .nr-learn-art {
+  background-color: var(--color-white);
+  border-radius: 21px;
+  overflow: hidden;
+}
+
+.reference-page--industrial-trainings .nr-learn-metric {
+  grid-column-gap: 10px;
+  grid-row-gap: 10px;
+  color: var(--color-white);
+  background-color: var(--color-learn-metric-surface);
+  border-radius: 50px;
+  align-items: center;
+  padding: 13px 22px;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  position: absolute;
+  bottom: 0;
+  left: 6%;
+  transform: rotate(-2deg);
+}
+
+.reference-page--industrial-trainings .nr-learn-count {
+  color: var(--color-learn-count-text);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.reference-page--industrial-trainings .nr-learn-tag {
+  color: var(--color-brand);
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.reference-page--industrial-trainings .nr-learn-title {
+  color: var(--color-ink-heading);
+  letter-spacing: -.05em;
+  margin: 0 0 18px;
+  font-family: Helvetica;
+  font-size: clamp(36px, 4.3vw, 64px);
+  font-weight: 700;
+  line-height: 1.03;
+}
+
+.reference-page--industrial-trainings .nr-learn-accent {
+  color: var(--color-accent);
+}
+
+.reference-page--industrial-trainings .nr-learn-lead {
+  color: var(--color-learn-lead-text);
+  margin: 0 0 15px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.reference-page--industrial-trainings .nr-learn-text {
+  color: var(--color-learn-text-text);
+  margin: 0 0 14px;
+  font-family: Helvetica;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.reference-page--industrial-trainings .nr-learn-row {
+  grid-column-gap: 14px;
+  grid-row-gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 23px;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-action {
+  color: var(--color-white);
+  text-align: center;
+  background-color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  border-radius: 80px;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 21px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.25;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-outline {
+  color: var(--color-ink-heading);
+  text-align: center;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-learn-outline-border);
+  border-radius: 80px;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 21px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.25;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-wrap {
+  color: var(--color-ink-heading);
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 44px 0;
+  font-family: Helvetica;
+}
+
+.reference-page--industrial-trainings .nr-learn-choose {
+  grid-column-gap: 16px;
+  grid-row-gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0 65px;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-choice {
+  color: var(--color-ink-heading);
+  text-align: center;
+  background-color: var(--color-learn-choice-surface);
+  border-radius: 60px;
+  padding: 14px 22px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.reference-page--industrial-trainings .nr-learn-intro {
+  text-align: center;
+  max-width: 790px;
+  margin: 0 auto 35px;
+}
+
+.reference-page--industrial-trainings .nr-learn-heading {
+  color: var(--color-ink-heading);
+  letter-spacing: -.045em;
+  margin: 0 0 18px;
+  font-size: clamp(32px, 3.6vw, 50px);
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+.reference-page--industrial-trainings .nr-learn-coursegrid {
+  grid-column-gap: 20px;
+  grid-row-gap: 20px;
+  flex-wrap: wrap;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-course {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-learn-course-border);
+  border-radius: 24px;
+  flex: 430px;
+  min-width: 0;
+  padding: clamp(22px, 2.5vw, 36px);
+  box-shadow: 0 8px 26px var(--color-learn-course-shadow);
+}
+
+.reference-page--industrial-trainings .nr-learn-wide {
+  background-color: var(--color-learn-wide-surface);
+  border: 1px solid var(--color-learn-course-border);
+  border-radius: 24px;
+  flex: 100%;
+  min-width: 0;
+  padding: clamp(22px, 2.5vw, 36px);
+  box-shadow: 0 8px 26px var(--color-learn-course-shadow);
+}
+
+.reference-page--industrial-trainings .nr-learn-label {
+  color: var(--color-ink-heading);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.reference-page--industrial-trainings .nr-learn-sub {
+  color: var(--color-ink-heading);
+  letter-spacing: -.035em;
+  margin: 0 0 12px;
+  font-size: clamp(22px, 2vw, 29px);
+  font-weight: var(--font-weight-card-heading);
+  line-height: 1.13;
+}
+
+.reference-page--industrial-trainings .nr-learn-list {
+  grid-column-gap: 8px;
+  grid-row-gap: 8px;
+  flex-wrap: wrap;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style-type: none;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-point {
+  color: var(--color-learn-point-text);
+  background-color: var(--color-learn-point-surface);
+  border-radius: 14px;
+  padding: 8px 12px;
+  font-size: 14px;
+  line-height: 1.35;
+  list-style-type: none;
+}
+
+.reference-page--industrial-trainings .nr-learn-violet {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background-color: var(--color-surface-lavender);
+  border-radius: 60px;
+  margin-bottom: 20px;
+  padding: 8px 15px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+  display: inline-block;
+}
+
+.reference-page--industrial-trainings .nr-learn-mint {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background-color: var(--color-learn-mint-surface);
+  border-radius: 60px;
+  margin-bottom: 20px;
+  padding: 8px 15px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+  display: inline-block;
+}
+
+.reference-page--industrial-trainings .nr-learn-sky {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background-color: var(--color-learn-sky-surface);
+  border-radius: 60px;
+  margin-bottom: 20px;
+  padding: 8px 15px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+  display: inline-block;
+}
+
+.reference-page--industrial-trainings .nr-learn-pink {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background-color: var(--color-learn-pink-surface);
+  border-radius: 60px;
+  margin-bottom: 20px;
+  padding: 8px 15px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+  display: inline-block;
+}
+
+.reference-page--industrial-trainings .nr-learn-peach {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background-color: var(--color-learn-peach-surface);
+  border-radius: 60px;
+  margin-bottom: 20px;
+  padding: 8px 15px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+  display: inline-block;
+}
+
+.reference-page--industrial-trainings .nr-learn-short {
+  background-color: var(--color-learn-short-surface);
+  border-radius: 26px;
+  flex-direction: column;
+  flex: 416px;
+  align-items: flex-start;
+  min-width: 0;
+  padding: clamp(22px, 3vw, 42px);
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-long {
+  background-color: var(--color-learn-long-surface);
+  border-radius: 26px;
+  flex-direction: column;
+  flex: 416px;
+  align-items: flex-start;
+  min-width: 0;
+  padding: clamp(22px, 3vw, 42px);
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-programme {
+  color: var(--color-ink-heading);
+  letter-spacing: -.04em;
+  margin: 0 0 18px;
+  font-size: clamp(28px, 2.7vw, 40px);
+  font-weight: var(--font-weight-card-heading);
+  line-height: 1.09;
+}
+
+.reference-page--industrial-trainings .nr-learn-gains {
+  flex: 1;
+  margin: 12px 0 24px;
+  padding: 0 0 0 19px;
+}
+
+.reference-page--industrial-trainings .nr-learn-gain {
+  color: var(--color-learn-gain-text);
+  margin-bottom: 6px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.reference-page--industrial-trainings .nr-learn-practice {
+  background-color: var(--color-learn-mint-surface);
+  border-radius: 21px;
+  flex: 295px;
+  min-width: 0;
+  padding: 26px;
+}
+
+.reference-page--industrial-trainings .nr-learn-options {
+  background-color: var(--color-learn-pink-surface);
+  border-radius: 21px;
+  flex: 295px;
+  min-width: 0;
+  padding: 26px;
+}
+
+.reference-page--industrial-trainings .nr-learn-mentor {
+  background-color: var(--color-surface-lavender);
+  border-radius: 21px;
+  flex: 295px;
+  min-width: 0;
+  padding: 26px;
+}
+
+.reference-page--industrial-trainings .nr-learn-tech {
+  background-color: var(--color-learn-sky-surface);
+  border-radius: 21px;
+  flex: 295px;
+  min-width: 0;
+  padding: 26px;
+}
+
+.reference-page--industrial-trainings .nr-learn-timing {
+  background-color: var(--color-learn-peach-surface);
+  border-radius: 21px;
+  flex: 295px;
+  min-width: 0;
+  padding: 26px;
+}
+
+.reference-page--industrial-trainings .nr-learn-career {
+  background-color: var(--color-learn-career-surface);
+  border-radius: 21px;
+  flex: 295px;
+  min-width: 0;
+  padding: 26px;
+}
+
+.reference-page--industrial-trainings .nr-learn-symbol {
+  color: var(--color-learn-symbol-text);
+  background-color: var(--color-white);
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 25px;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-symbol.nr-learn-practice-icon {
+  color: var(--color-learn-practice-icon-text);
+}
+
+.reference-page--industrial-trainings .nr-learn-symbol.nr-learn-options-icon {
+  color: var(--color-learn-options-icon-text);
+}
+
+.reference-page--industrial-trainings .nr-learn-symbol.nr-learn-mentor-icon {
+  color: var(--color-learn-mentor-icon-text);
+}
+
+.reference-page--industrial-trainings .nr-learn-symbol.nr-learn-tech-icon {
+  color: var(--color-learn-tech-icon-text);
+}
+
+.reference-page--industrial-trainings .nr-learn-symbol.nr-learn-timing-icon {
+  color: var(--color-learn-timing-icon-text);
+}
+
+.reference-page--industrial-trainings .nr-learn-symbol.nr-learn-career-icon {
+  color: var(--color-learn-career-icon-text);
+}
+
+.reference-page--industrial-trainings .nr-learn-eligibility {
+  grid-column-gap: 32px;
+  grid-row-gap: 32px;
+  background-image: linear-gradient(120deg, var(--color-learn-eligibility-surface), var(--color-learn-eligibility-surface-2));
+  border-radius: 25px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: clamp(22px, 4vw, 52px);
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-half {
+  flex: 360px;
+  min-width: 0;
+}
+
+.reference-page--industrial-trainings .nr-learn-split {
+  grid-column-gap: 44px;
+  grid-row-gap: 44px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-left {
+  flex: 340px;
+  min-width: 0;
+}
+
+.reference-page--industrial-trainings .nr-learn-right {
+  flex: 1.35 430px;
+  width: 100%;
+  min-width: 0;
+  margin-bottom: 24px;
+}
+
+.reference-page--industrial-trainings .nr-learn-step {
+  grid-column-gap: 15px;
+  grid-row-gap: 15px;
+  border-bottom: 1px solid var(--color-learn-step-border);
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 0;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-question {
+  color: var(--color-ink-heading);
+  letter-spacing: -.025em;
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.reference-page--industrial-trainings .nr-learn-contact {
+  grid-column-gap: 34px;
+  grid-row-gap: 34px;
+  background-image: linear-gradient(140deg, var(--color-learn-contact-surface), var(--color-learn-contact-surface-2) 70%, var(--color-learn-contact-surface-3));
+  border-radius: 28px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: clamp(18px, 3vw, 42px);
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-closing {
+  color: var(--color-white);
+  letter-spacing: -.045em;
+  margin: 0 0 20px;
+  font-size: clamp(32px, 3.5vw, 48px);
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+.reference-page--industrial-trainings .nr-learn-light {
+  color: var(--color-learn-light-text);
+  margin: 0 0 12px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.reference-page--industrial-trainings .nr-learn-formslot {
+  background-color: var(--color-white);
+  border-radius: 22px;
+  flex: 410px;
+  min-width: 0;
+  padding: clamp(16px, 2vw, 28px);
+}
+
+.reference-page--industrial-trainings .nr-course-controls {
+  grid-column-gap: 16px;
+  grid-row-gap: 16px;
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-course-count {
+  color: var(--color-learn-hero-text);
+  font-family: Arial, Helvetica Neue, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.reference-page--industrial-trainings .nr-course-previous {
+  color: var(--color-ink-heading);
+  cursor: pointer;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-course-previous-border);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  display: flex;
+  font-weight: 400;
+}
+
+.reference-page--industrial-trainings .nr-course-next {
+  color: var(--color-white);
+  cursor: pointer;
+  background-color: var(--color-transparent);
+  border: 1px solid var(--color-course-previous-border);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  display: flex;
+  font-weight: 400;
+}
+
+.reference-page--industrial-trainings .nr-course-next:hover {
+  color: var(--color-black);
+}
+
+.reference-page--industrial-trainings .nr-programme-details {
+  width: 100%;
+  margin: 0 0 20px;
+}
+
+.reference-page--industrial-trainings .nr-programme-toggle {
+  grid-column-gap: 9px;
+  grid-row-gap: 9px;
+  color: var(--color-ink-heading);
+  cursor: pointer;
+  background-color: var(--color-transparent);
+  border-radius: 50px;
+  align-items: center;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  display: inline-flex;
+}
+
+.reference-page--industrial-trainings .nr-programme-less {
+  display: none;
+}
+
+.reference-page--industrial-trainings .nr-programme-more {
+  color: var(--color-brand);
+}
+
+.reference-page--industrial-trainings .nr-learn-step-icon {
+  color: var(--color-learn-step-icon-text);
+  background-color: var(--color-learn-step-icon-surface);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 43px;
+  min-width: 43px;
+  height: 43px;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-learn-step-icon.nr-training-icon-programme {
+  color: var(--color-training-icon-programme-text);
+  background-color: var(--color-surface-lavender);
+}
+
+.reference-page--industrial-trainings .nr-learn-step-icon.nr-training-icon-specialization {
+  color: var(--color-training-icon-specialization-text);
+  background-color: var(--color-learn-mint-surface);
+}
+
+.reference-page--industrial-trainings .nr-learn-step-icon.nr-training-icon-enquiry {
+  color: var(--color-training-icon-enquiry-text);
+  background-color: var(--color-learn-sky-surface);
+}
+
+.reference-page--industrial-trainings .nr-learn-step-icon.nr-training-icon-discussion {
+  color: var(--color-training-icon-discussion-text);
+  background-color: var(--color-learn-pink-surface);
+}
+
+.reference-page--industrial-trainings .nr-learn-step-icon.nr-training-icon-graduation {
+  color: var(--color-training-icon-graduation-text);
+  background-color: var(--color-learn-peach-surface);
+}
+
+.reference-page--industrial-trainings .nr-enquiry-guide {
+  grid-column-gap: 12px;
+  grid-row-gap: 12px;
+  color: var(--color-learn-hero-text);
+  background-image: linear-gradient(125deg, var(--color-enquiry-guide-surface), var(--color-enquiry-guide-surface-2));
+  border-radius: 22px;
+  flex-direction: column;
+  flex: .65 330px;
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  display: flex;
+  position: sticky;
+  top: 110px;
+}
+
+.reference-page--industrial-trainings .nr-enquiry-heading {
+  color: var(--color-learn-hero-text);
+  letter-spacing: -.025em;
+  margin: 0 0 4px;
+  font-family: Helvetica;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.reference-page--industrial-trainings .nr-enquiry-line {
+  grid-column-gap: 10px;
+  grid-row-gap: 10px;
+  align-items: flex-start;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-enquiry-check {
+  color: var(--color-enquiry-check-text);
+  background-color: var(--color-white);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 21px;
+  min-width: 21px;
+  height: 21px;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .nr-enquiry-caption {
+  color: var(--color-enquiry-caption-text);
+  font-family: Helvetica;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.reference-page--industrial-trainings .nr-training-navigation {
+  grid-column-gap: 16px;
+  grid-row-gap: 16px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+  display: flex;
+}
+
+.reference-page--industrial-trainings .svg, .reference-page--industrial-trainings .svg-3 {
+  color: var(--color-black);
+}
+
+@media screen and (min-width: 1440px) {
+
+  .reference-page--industrial-trainings .heading-33.h2.who_areu {
+    font-size: 30px;
+  }
+
+  .reference-page--industrial-trainings .heading-33.h2.who_areu.thriving_egins2h2 {
+    text-transform: none;
+  }
+
+  .reference-page--industrial-trainings .border-wrap {
+    position: sticky;
+    top: 0;
+  }
+}
+
+@media screen and (max-width: 991px) {
+
+  .reference-page--industrial-trainings .heading-33.h2.exclusive-rewardsh2 {
+    line-height: 30px;
+  }
+
+  .reference-page--industrial-trainings .border-wrap {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .reference-page--industrial-trainings .nr-learn-course {
+    flex-basis: 320px;
+  }
+
+  .reference-page--industrial-trainings .nr-enquiry-guide {
+    flex-grow: 1;
+    position: static;
+    top: auto;
+  }
+}
+
+@media screen and (max-width: 767px) {
+
+  .reference-page--industrial-trainings .heading-33.h2 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .reference-page--industrial-trainings .heading-33.h2.benefits-trainingdivh2 {
+    line-height: 25px;
+  }
+
+  .reference-page--industrial-trainings .paragraph.contact-pra {
+    font-size: 15px;
+  }
+
+  .reference-page--industrial-trainings .kas-training-image {
+    border-radius: 14px;
+  }
+
+  .reference-page--industrial-trainings .nr-learn-hero {
+    padding-top: 105px;
+    padding-bottom: 34px;
+  }
+
+  .reference-page--industrial-trainings .nr-learn-visual {
+    transform: none;
+  }
+
+  .reference-page--industrial-trainings .nr-learn-wrap {
+    padding-top: 26px;
+    padding-bottom: 26px;
+  }
+}
+
+@media screen and (max-width: 479px) {
+
+  .reference-page--industrial-trainings .button {
+    white-space: nowrap;
+  }
+
+  .reference-page--industrial-trainings .heading-33.h2 {
+    font-size: 30px;
+    line-height: 35px;
+  }
+
+  .reference-page--industrial-trainings .h2 {
+    font-size: 30px;
+  }
+
+  .reference-page--industrial-trainings .border-wrap {
+    padding: 20px;
+  }
+
+  .reference-page--industrial-trainings .paragraph {
+    font-size: 15px;
+  }
+
+  .reference-page--industrial-trainings .nr-learn-action, .reference-page--industrial-trainings .nr-learn-outline, .reference-page--industrial-trainings .nr-learn-choice {
+    width: 100%;
+    font-weight: 400;
+  }
+}
+
+.reference-page--industrial-trainings #w-node-_020930a7-6a15-8bc0-5f39-980d902b7135-26663ddd {
+  grid-area: span 1 / span 1 / span 1 / span 1;
+}
+
+
+@keyframes kas-header-training-pulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--color-header-pulse), 0 0 0 0 var(--color-header-pulse);
+  }
+  40% {
+    box-shadow: 0 0 0 10px var(--color-header-pulse-transparent), 0 0 0 0 var(--color-header-pulse);
+  }
+  80% {
+    box-shadow: 0 0 0 10px var(--color-header-pulse-transparent), 0 0 0 10px var(--color-header-pulse-transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 0 var(--color-header-pulse-transparent), 0 0 0 10px var(--color-header-pulse-transparent);
+  }
+}
+
+
+.reference-page--industrial-trainings #training-courses .nr-learn-coursegrid{display:flex;flex-wrap:nowrap;gap:20px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;cursor:grab;padding:8px 0 16px;scroll-behavior:auto!important}
+.reference-page--industrial-trainings #training-courses .nr-learn-coursegrid::-webkit-scrollbar{display:none}
+.reference-page--industrial-trainings #training-courses .nr-learn-coursegrid>*{box-sizing:border-box;flex:0 0 calc(40% - 16px);scroll-snap-align:start;min-width:0}
+.reference-page--industrial-trainings #training-courses .nr-learn-coursegrid[data-mouse]{scroll-snap-type:none;user-select:none;-webkit-user-select:none}
+.reference-page--industrial-trainings #training-courses .nr-learn-coursegrid:active{cursor:grabbing}
+.reference-page--industrial-trainings #training-courses .nr-course-count{display:flex;align-items:center;justify-content:center;min-width:0;font-size:0;flex:0 1 auto}
+.reference-page--industrial-trainings #training-courses .nr-training-dot{display:flex;align-items:center;justify-content:center;appearance:none;background:var(--color-apps-hero-surface-3);border:0;padding:0;margin:0;min-width:13px;width:21px;height:40px;cursor:pointer;transition:width .24s ease}
+.reference-page--industrial-trainings #training-courses .nr-training-dot::before{content:"";width:8px;height:8px;border-radius:50px;background:var(--color-training-dot-surface);transition:width .24s ease,background-color .24s ease}
+.reference-page--industrial-trainings #training-courses .nr-training-dot:hover::before{background:var(--color-training-dot-surface-2)}
+.reference-page--industrial-trainings #training-courses .nr-training-dot[aria-current="true"]{width:42px;flex-shrink:0}
+.reference-page--industrial-trainings #training-courses .nr-training-dot[aria-current="true"]::before{width:32px;background:var(--color-accent)}
+.reference-page--industrial-trainings #training-courses .nr-training-dot:focus-visible{outline:2px solid var(--color-accent);outline-offset:1px}
+@media(max-width:480px){.reference-page--industrial-trainings #training-courses .nr-course-controls{gap:6px}.reference-page--industrial-trainings #training-courses .nr-training-dot{width:17px}.reference-page--industrial-trainings #training-courses .nr-training-dot[aria-current="true"]{width:32px}.reference-page--industrial-trainings #training-courses .nr-training-dot[aria-current="true"]::before{width:25px}}
+@media(prefers-reduced-motion:reduce){.reference-page--industrial-trainings #training-courses .nr-training-dot,.reference-page--industrial-trainings #training-courses .nr-training-dot::before{transition:none}}
+@media(max-width:991px){.reference-page--industrial-trainings #training-courses .nr-learn-coursegrid>*{flex-basis:calc(50% - 10px)}}
+@media(max-width:767px){.reference-page--industrial-trainings #training-courses .nr-learn-coursegrid>*{flex-basis:100%}.reference-page--industrial-trainings #training-courses .nr-course-controls{order:-1;width:100%;margin:auto}.reference-page--industrial-trainings #training-courses .nr-learn-row{justify-content:center}}
+.reference-page--industrial-trainings #training-courses :is(.nr-course-previous,.nr-course-next){display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background-color .18s ease,border-color .18s ease,color .18s ease}
+.reference-page--industrial-trainings #training-courses :is(.nr-course-previous,.nr-course-next) :is(svg,svg *){color:inherit!important;stroke:currentColor!important;fill:none!important;pointer-events:none}
+.reference-page--industrial-trainings #training-courses :is(.nr-course-previous,.nr-course-next):is(:hover,:focus-visible,:active){background:var(--color-ink-heading)!important;border-color:var(--color-ink-heading)!important;color:var(--color-white)!important}
+.reference-page--industrial-trainings #training-courses :is(.nr-course-previous,.nr-course-next):is(:hover,:focus-visible,:active) :is(svg,svg *){stroke:var(--color-white)!important;color:var(--color-white)!important}
+.reference-page--industrial-trainings #training-courses .nr-course-previous{background:var(--color-white)!important;border-color:var(--color-course-previous-border)!important;color:var(--color-ink-heading)!important;font-weight: 400}
+.reference-page--industrial-trainings #training-courses .nr-course-next{background:var(--color-accent)!important;border-color:var(--color-accent)!important;color:var(--color-white)!important;font-weight: 400}
+
+
+.reference-page--industrial-trainings #training-benefits .nr-learn-coursegrid{display:flex;flex-wrap:nowrap;gap:20px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;cursor:grab;padding:8px 0 16px;scroll-behavior:auto!important}
+.reference-page--industrial-trainings #training-benefits .nr-learn-coursegrid::-webkit-scrollbar{display:none}
+.reference-page--industrial-trainings #training-benefits .nr-learn-coursegrid>*{box-sizing:border-box;flex:0 0 calc(31.25% - 18.75px);scroll-snap-align:start;min-width:0}
+.reference-page--industrial-trainings #training-benefits .nr-learn-coursegrid[data-mouse]{scroll-snap-type:none;user-select:none;-webkit-user-select:none}
+.reference-page--industrial-trainings #training-benefits .nr-learn-coursegrid:active{cursor:grabbing}
+.reference-page--industrial-trainings #training-benefits .nr-course-count{display:flex;align-items:center;justify-content:center;min-width:0;font-size:0;flex:0 1 auto}
+.reference-page--industrial-trainings #training-benefits .nr-training-dot{display:flex;align-items:center;justify-content:center;appearance:none;background:var(--color-apps-hero-surface-3);border:0;padding:0;margin:0;min-width:13px;width:21px;height:40px;cursor:pointer;transition:width .24s ease}
+.reference-page--industrial-trainings #training-benefits .nr-training-dot::before{content:"";width:8px;height:8px;border-radius:50px;background:var(--color-training-dot-surface);transition:width .24s ease,background-color .24s ease}
+.reference-page--industrial-trainings #training-benefits .nr-training-dot:hover::before{background:var(--color-training-dot-surface-2)}
+.reference-page--industrial-trainings #training-benefits .nr-training-dot[aria-current="true"]{width:42px;flex-shrink:0}
+.reference-page--industrial-trainings #training-benefits .nr-training-dot[aria-current="true"]::before{width:32px;background:var(--color-accent)}
+.reference-page--industrial-trainings #training-benefits .nr-training-dot:focus-visible{outline:2px solid var(--color-accent);outline-offset:1px}
+@media(max-width:480px){.reference-page--industrial-trainings #training-benefits .nr-training-navigation{gap:6px}.reference-page--industrial-trainings #training-benefits .nr-training-dot{width:17px}.reference-page--industrial-trainings #training-benefits .nr-training-dot[aria-current="true"]{width:32px}.reference-page--industrial-trainings #training-benefits .nr-training-dot[aria-current="true"]::before{width:25px}}
+@media(prefers-reduced-motion:reduce){.reference-page--industrial-trainings #training-benefits .nr-training-dot,.reference-page--industrial-trainings #training-benefits .nr-training-dot::before{transition:none}}
+@media(max-width:991px){.reference-page--industrial-trainings #training-benefits .nr-learn-coursegrid>*{flex-basis:calc(50% - 10px)}}
+@media(max-width:767px){.reference-page--industrial-trainings #training-benefits .nr-learn-coursegrid>*{flex-basis:100%}.reference-page--industrial-trainings #training-benefits .nr-training-navigation{width:100%;margin:12px auto}.reference-page--industrial-trainings #training-benefits .nr-learn-row{justify-content:center}}
+.reference-page--industrial-trainings #training-benefits :is(.nr-course-previous,.nr-course-next){display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background-color .18s ease,border-color .18s ease,color .18s ease}
+.reference-page--industrial-trainings #training-benefits :is(.nr-course-previous,.nr-course-next) :is(svg,svg *){color:inherit!important;stroke:currentColor!important;fill:none!important;pointer-events:none}
+.reference-page--industrial-trainings #training-benefits :is(.nr-course-previous,.nr-course-next):is(:hover,:focus-visible,:active){background:var(--color-ink-heading)!important;border-color:var(--color-ink-heading)!important;color:var(--color-white)!important}
+.reference-page--industrial-trainings #training-benefits :is(.nr-course-previous,.nr-course-next):is(:hover,:focus-visible,:active) :is(svg,svg *){stroke:var(--color-white)!important;color:var(--color-white)!important}
+.reference-page--industrial-trainings #training-benefits .nr-course-previous{background:var(--color-white)!important;border-color:var(--color-course-previous-border)!important;color:var(--color-ink-heading)!important;font-weight: 400}
+.reference-page--industrial-trainings #training-benefits .nr-course-next{background:var(--color-accent)!important;border-color:var(--color-accent)!important;color:var(--color-white)!important;font-weight: 400}
